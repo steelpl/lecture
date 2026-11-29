@@ -1,79 +1,162 @@
 {
   "course": "CE202",
   "purpose": "통계량·확률·추론의 의미를 손계산과 계산표로 확인. 코딩 숙련보다 가정과 결과 해석에 집중",
-  "selection": "학習목표에 필요한 경우만 실습. 강의와 손계산으로 충분한 주차는 별도 파일 없음",
+  "selection": "학습목표에 필요한 경우만 실습. 강의와 손계산으로 충분한 주차는 별도 파일 없음",
   "activities": [
     {
       "week": 1,
       "file": "week01/CE202_W01.xlsx",
       "title": "도수표·상대도수",
-      "task": "색상별 도수의 합과 상대도수 확인. 첫 도수 180을 230으로 변경",
+      "task": "상대도수 계산. 화이트 도수 180을 230으로 바꾸고 분모와 상대도수의 변화 확인",
       "format": "Excel",
       "optional": false,
-      "url": "week01/CE202_W01.xlsx"
+      "url": "week01/CE202_W01.xlsx",
+      "objectives": [
+        {
+          "session": "W01b",
+          "text": "도수분포표 작성과 상대도수·누적상대도수 계산"
+        }
+      ]
     },
     {
       "week": 2,
       "file": "week02/CE202_W02.xlsx",
       "title": "대푯값·산포",
-      "task": "생산량 800을 300으로 바꾸어 평균과 중앙값 비교. 분산의 분모 n과 n−1 구분",
+      "task": "생산량 800을 300으로 바꾸어 평균·중앙값의 변화량 비교. 같은 제곱편차합을 n과 n−1로 나눈 결과 비교",
       "format": "Excel",
       "optional": false,
-      "url": "week02/CE202_W02.xlsx"
+      "url": "week02/CE202_W02.xlsx",
+      "objectives": [
+        {
+          "session": "W02a",
+          "text": "중앙값·최빈값 계산과 극단값의 영향 비교"
+        },
+        {
+          "session": "W02b",
+          "text": "표본분산·표준편차 계산과 자유도 보정 설명"
+        }
+      ]
     },
     {
       "week": 6,
       "file": "week06/CE202_W06.xlsx",
       "title": "이항분포",
-      "task": "n=10에서 불량확률 p=0.05를 0.20으로 변경. P(2≤X≤4)와 분포의 이동 비교",
+      "task": "n=10, p=0.05에서 P(2≤X≤4) 계산. p를 0.20으로 바꾸어 분포의 중심 이동 확인",
       "format": "Excel",
       "optional": false,
-      "url": "week06/CE202_W06.xlsx"
+      "url": "week06/CE202_W06.xlsx",
+      "objectives": [
+        {
+          "session": "W06a",
+          "text": "이항분포로 성공 횟수의 확률·평균·분산 계산"
+        }
+      ]
     },
     {
       "week": 8,
       "file": "week08/CE202_W08.xlsx",
       "title": "정규분포",
-      "task": "평균 50에서 표준편차 8을 4로 변경. P(50<X<60)과 곡선 비교",
+      "task": "평균 50·표준편차 8에서 P(50≤X≤60) 계산. 표준편차를 4로 줄일 때 곡선과 확률 비교",
       "format": "Excel",
       "optional": false,
-      "url": "week08/CE202_W08.xlsx"
+      "url": "week08/CE202_W08.xlsx",
+      "objectives": [
+        {
+          "session": "W08a",
+          "text": "정규분포의 평균·표준편차와 곡선 모양의 관계 설명"
+        },
+        {
+          "session": "W08a",
+          "text": "표준화와 표준정규분포표로 구간 확률 계산"
+        }
+      ]
     },
     {
       "week": 9,
       "file": "week09/CE202_W09.xlsx",
       "title": "표본평균의 분포",
-      "task": "{1,2,3,4}에서 두 번 복원추출하는 16개 표본 확인. 표본평균의 분산과 σ²/2 비교",
+      "task": "{1,2,3,4}에서 두 번 복원추출한 16개 표본의 평균 계산. 표본평균의 분산과 σ²/2 비교",
       "format": "Excel",
       "optional": false,
-      "url": "week09/CE202_W09.xlsx"
+      "url": "week09/CE202_W09.xlsx",
+      "objectives": [
+        {
+          "session": "W09a",
+          "text": "복원·비복원추출에서 표본평균의 평균·분산 계산"
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "file": "week10/CE202_W10.xlsx",
+      "title": "신뢰구간의 반복 실험",
+      "task": "표본 100개로 만든 95% 신뢰구간 중 모평균을 포함한 비율 확인. 90%·99%의 폭과 비율 비교",
+      "format": "Excel",
+      "optional": false,
+      "url": "week10/CE202_W10.xlsx",
+      "objectives": [
+        {
+          "session": "W10b",
+          "text": "95% 신뢰구간의 뜻을 반복 추출로 해석"
+        },
+        {
+          "session": "W10b",
+          "text": "신뢰수준·표본 크기와 구간 폭의 관계 설명"
+        }
+      ]
     },
     {
       "week": 11,
       "file": "week11/CE202_W11.xlsx",
       "title": "대응 평균 차이의 신뢰구간",
-      "task": "10명의 교육 전후 차이 계산. 신뢰수준 95%와 99%의 구간 폭 비교",
+      "task": "10명의 교육 전후 차이로 95% 신뢰구간 계산. 0 포함 여부와 99% 구간의 폭 비교",
       "format": "Excel",
       "optional": false,
-      "url": "week11/CE202_W11.xlsx"
+      "url": "week11/CE202_W11.xlsx",
+      "objectives": [
+        {
+          "session": "W11a",
+          "text": "짝비교 자료의 차이로 신뢰구간 계산"
+        }
+      ]
     },
     {
       "week": 13,
       "file": "week13/CE202_W13.xlsx",
       "title": "분산분석",
-      "task": "6대 기계 자료의 집단간·집단내 변동 계산. 기계 6의 네 값에 모두 5를 더해 비교",
+      "task": "6대 기계 자료로 집단간·집단내 변동과 F 계산. 기계 6의 네 값에 모두 5를 더해 비교",
       "format": "Excel",
       "optional": false,
-      "url": "week13/CE202_W13.xlsx"
+      "url": "week13/CE202_W13.xlsx",
+      "objectives": [
+        {
+          "session": "W13b",
+          "text": "총변동을 집단 간·집단 내 제곱합으로 분해"
+        },
+        {
+          "session": "W13b",
+          "text": "F통계량 계산과 분산분석 결과 해석"
+        }
+      ]
     },
     {
       "week": 14,
       "file": "week14/CE202_W14.xlsx",
       "title": "최소제곱 직선",
-      "task": "8쌍 자료로 기울기·잔차 계산. 마지막 y=1450을 1000으로 변경",
+      "task": "8쌍 자료로 기울기·잔차 계산. 마지막 y=1450을 1000으로 바꾸어 직선의 변화 확인",
       "format": "Excel",
       "optional": false,
-      "url": "week14/CE202_W14.xlsx"
+      "url": "week14/CE202_W14.xlsx",
+      "objectives": [
+        {
+          "session": "W14b",
+          "text": "최소제곱법으로 단순선형회귀 계수 추정"
+        },
+        {
+          "session": "W14b",
+          "text": "결정계수와 평균제곱오차로 적합도 평가"
+        }
+      ]
     }
   ],
   "lecture_bindings": {
@@ -125,7 +208,12 @@
     ],
     "CE202_W09b_SampleDist2.pptx": [],
     "CE202_W10a_Inference1.pptx": [],
-    "CE202_W10b_Inference2.pptx": [],
+    "CE202_W10b_Inference2.pptx": [
+      {
+        "text": "신뢰구간의 반복 실험 (Excel)",
+        "url": "https://github.com/steelpl/lecture/blob/main/CE202-statistics-for-engineers/week10/CE202_W10.xlsx"
+      }
+    ],
     "CE202_W11a_Inference3.pptx": [
       {
         "text": "교육 전후 차이의 구간 (Excel)",
