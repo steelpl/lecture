@@ -26,6 +26,6 @@ Learning goal: define a research question â†’ select suitable data and methods â
 
 Practice is provided only for the sessions listed above. Python basics are optional. The quantile-regression notebook is an alternative to Excel Solver; completing both is unnecessary.
 
-Start with the question, inputs and task in each activity. Explain how the results relate to the concept and its assumptions.
+Start with the goals, principle and task in each activity. Each notebook ends with a check, a problem to solve yourself and a judgement question. Explain how the results relate to the concept and its assumptions.
 
 Lecture PPTX files are maintained in the local common-materials folder. Class dates, times and deadlines are managed separately. Observation and publication years remain unchanged.
