@@ -7,5 +7,6 @@
 운영 일정 미등록 과목: 날짜·요일·평가 운영 확정 후 별도 등록
 
 - [CE272 · 수리학 공통 학습 계획](CE272-hydraulics/COURSE_PLAN.md)
+- [CE387 · 수자원빅데이터분석및실습 공통 학습 계획](CE387-big-data-analysis/COURSE_PLAN.md)
 
 - [CE776 · Course information](CE776-climate-change-carbon-water-cycle/CURRENT_OFFERING.md) — Class days, times and deadlines to be announced

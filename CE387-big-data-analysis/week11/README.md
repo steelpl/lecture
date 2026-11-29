@@ -1,8 +1,8 @@
-# 최적화 실습 · 지도학습 개요
+# 퀴즈 #3·최적화 (2) 실습 · 지도학습 개요
 
 **경사하강법**
 
-작은 회귀 자료의 기울기와 갱신 확인. 학습률에 따른 손실 변화 비교
+f(w)=(w−3)²에서 학습률 0.1·0.9·1.1의 수렴·진동·발산 비교. 한 변수 회귀의 기울기 확인
 
 [경사하강법 열기·Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week11/CE387_W11.ipynb)
 
