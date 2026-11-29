@@ -56,8 +56,9 @@
       "sessions": [
         {
           "id": "W04a",
-          "topic": "확률",
-          "kind": "lesson"
+          "topic": "퀴즈 #1·확률",
+          "kind": "lesson",
+          "quiz": true
         },
         {
           "id": "W04b",
@@ -101,8 +102,9 @@
       "sessions": [
         {
           "id": "W07a",
-          "topic": "퀴즈·전반부 복습",
-          "kind": "lesson"
+          "topic": "퀴즈 #2·전반부 복습",
+          "kind": "lesson",
+          "quiz": true
         },
         {
           "id": "W07b",
@@ -146,7 +148,7 @@
       "sessions": [
         {
           "id": "W10a",
-          "topic": "SVD·PCA 실습",
+          "topic": "선형대수 (5)·SVD·PCA 실습",
           "kind": "lesson"
         },
         {
@@ -161,8 +163,9 @@
       "sessions": [
         {
           "id": "W11a",
-          "topic": "최적화 실습",
-          "kind": "lesson"
+          "topic": "퀴즈 #3·최적화 (2) 실습",
+          "kind": "lesson",
+          "quiz": true
         },
         {
           "id": "W11b",
@@ -221,8 +224,9 @@
       "sessions": [
         {
           "id": "W15a",
-          "topic": "퀴즈·종합 복습",
-          "kind": "lesson"
+          "topic": "퀴즈 #4·종합 복습",
+          "kind": "lesson",
+          "quiz": true
         },
         {
           "id": "W15b",
@@ -241,7 +245,7 @@
       "week": 1,
       "part": "a",
       "calendar_slide": 7,
-      "pages": 30,
+      "pages": 33,
       "kind": "lesson"
     },
     {
@@ -252,7 +256,7 @@
       "week": 1,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 39,
+      "pages": 41,
       "kind": "lesson"
     },
     {
@@ -263,7 +267,7 @@
       "week": 2,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 36,
+      "pages": 38,
       "kind": "lesson"
     },
     {
@@ -274,7 +278,7 @@
       "week": 2,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 51,
+      "pages": 53,
       "kind": "lesson"
     },
     {
@@ -285,7 +289,7 @@
       "week": 3,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 34,
+      "pages": 35,
       "kind": "lesson"
     },
     {
@@ -296,7 +300,7 @@
       "week": 3,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 35,
+      "pages": 37,
       "kind": "lesson"
     },
     {
@@ -307,7 +311,7 @@
       "week": 4,
       "part": "a",
       "calendar_slide": 3,
-      "pages": 36,
+      "pages": 38,
       "kind": "lesson"
     },
     {
@@ -318,7 +322,7 @@
       "week": 4,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 21,
+      "pages": 23,
       "kind": "lesson"
     },
     {
@@ -329,7 +333,7 @@
       "week": 5,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 31,
+      "pages": 33,
       "kind": "lesson"
     },
     {
@@ -340,7 +344,7 @@
       "week": 5,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 33,
+      "pages": 35,
       "kind": "lesson"
     },
     {
@@ -351,7 +355,7 @@
       "week": 6,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 31,
+      "pages": 33,
       "kind": "lesson"
     },
     {
@@ -362,18 +366,18 @@
       "week": 6,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 40,
+      "pages": 42,
       "kind": "lesson"
     },
     {
       "id": "W07a",
       "file": "CE387_W07a_summary.pptx",
       "source_file": "2026_S2_BigData_Wk7a_summary.pptx",
-      "source_sha256": "01b2276ea8cfefebc5741d4f9f56d79d6be3ba65ea5cfc1fba3e4f936b8d0c77",
+      "source_sha256": "cb0058794ab08b33d8de8a49f17cb6b9388a03f29251f1c481c664fc852b14e7",
       "week": 7,
       "part": "a",
       "calendar_slide": 3,
-      "pages": 29,
+      "pages": 17,
       "kind": "lesson"
     },
     {
@@ -384,7 +388,7 @@
       "week": 8,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 43,
+      "pages": 45,
       "kind": "lesson"
     },
     {
@@ -395,7 +399,7 @@
       "week": 8,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 6,
+      "pages": 7,
       "kind": "lesson"
     },
     {
@@ -406,7 +410,7 @@
       "week": 9,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 31,
+      "pages": 33,
       "kind": "lesson"
     },
     {
@@ -417,7 +421,7 @@
       "week": 9,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 41,
+      "pages": 43,
       "kind": "lesson"
     },
     {
@@ -428,7 +432,7 @@
       "week": 10,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 6,
+      "pages": 7,
       "kind": "lesson"
     },
     {
@@ -439,7 +443,7 @@
       "week": 10,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 36,
+      "pages": 38,
       "kind": "lesson"
     },
     {
@@ -449,8 +453,8 @@
       "source_sha256": "86e07f16745835c8fbd71f5b75475500bfac232a67a0df4071fc693a6ab177a5",
       "week": 11,
       "part": "a",
-      "calendar_slide": 2,
-      "pages": 5,
+      "calendar_slide": 3,
+      "pages": 7,
       "kind": "lesson"
     },
     {
@@ -461,40 +465,40 @@
       "week": 11,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 40,
+      "pages": 42,
       "kind": "lesson"
     },
     {
       "id": "W12a",
       "file": "CE387_W12a_Regression.pptx",
       "source_file": "2026_S2_BigData_Wk12a_Regression.pptx",
-      "source_sha256": "55899cc60172477afdd3f5adb6316fa653417971ffe6253d1e764c941a3a9d20",
+      "source_sha256": "8a3e1d5ffeb8f3c2f29d3c5fe9a036495e1e3df52a9ce35cc8889e27126be5dc",
       "week": 12,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 43,
+      "pages": 44,
       "kind": "lesson"
     },
     {
       "id": "W12b",
       "file": "CE387_W12b_Classification.pptx",
       "source_file": "2026_S2_BigData_Wk12b_Classification.pptx",
-      "source_sha256": "dbd30ecbda6c54c56086a836ffe2556af2688f84e4fdcbc1ffdbd9e214a381cd",
+      "source_sha256": "57254735faf09b3519ad5b79a18c39c8f0eff9c5647029df530d6e84126595e5",
       "week": 12,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 46,
+      "pages": 48,
       "kind": "lesson"
     },
     {
       "id": "W13a",
       "file": "CE387_W13a_NeuralNetwork1.pptx",
       "source_file": "2026_S2_BigData_Wk13a_NeuralNetwork1.pptx",
-      "source_sha256": "6d494d2287f4bf43efa9eea167c29fd6f614f0a0b7b4a4fa9b3c104c0ad9b350",
+      "source_sha256": "ba45eb6e46a2687691bd7982eb4435af8bbd647cac617d109aa02a4aaca36527",
       "week": 13,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 35,
+      "pages": 36,
       "kind": "lesson"
     },
     {
@@ -505,7 +509,7 @@
       "week": 13,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 34,
+      "pages": 35,
       "kind": "lesson"
     },
     {
@@ -516,7 +520,7 @@
       "week": 14,
       "part": "a",
       "calendar_slide": 2,
-      "pages": 35,
+      "pages": 36,
       "kind": "lesson"
     },
     {
@@ -527,18 +531,18 @@
       "week": 14,
       "part": "b",
       "calendar_slide": 2,
-      "pages": 38,
+      "pages": 39,
       "kind": "lesson"
     },
     {
       "id": "W15a",
       "file": "CE387_W15a_Summary.pptx",
       "source_file": "2026_S2_BigData_Wk15a_Summary.pptx",
-      "source_sha256": "e083b962daae8bc4ae30b84b11649e5da53f48dc57ad35cceb10d52bdd33a769",
+      "source_sha256": "fe56eff153c788752f90c8ce024c5c32f31c175522155e447c308e38a0585f91",
       "week": 15,
       "part": "a",
-      "calendar_slide": 2,
-      "pages": 14,
+      "calendar_slide": 3,
+      "pages": 22,
       "kind": "lesson"
     }
   ]

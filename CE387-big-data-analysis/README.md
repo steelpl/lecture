@@ -17,7 +17,7 @@ Excel은 같은 문제의 계산 과정을 셀로 살펴보는 선택 자료. �
 | 06 | Monte Carlo·MCMC | 환승시간의 난수 실험과 Metropolis 체인 확인. 제안 폭 0.2·4·12 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week06/CE387_W06.ipynb) |
 | 08 | 벡터·행렬·변환 | 같은 행렬의 계산과 늘이기·투영·고유벡터 방향 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week08/CE387_W08.ipynb) |
 | 10 | 최소제곱·SVD·PCA | 의사역행렬의 잔차와 SVD 복원, 5개 관측의 중심화·주성분 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week10/CE387_W10.ipynb) |
-| 11 | 경사하강법 | 작은 회귀 자료의 기울기와 갱신 확인. 학습률에 따른 손실 변화 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week11/CE387_W11.ipynb) |
+| 11 | 경사하강법 | f(w)=(w−3)²에서 학습률 0.1·0.9·1.1의 수렴·진동·발산 비교. 한 변수 회귀의 기울기 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week11/CE387_W11.ipynb) |
 | 12 | 회귀·분류 | 학습·테스트 자료를 구분하여 예측과 분류 성능 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week12/CE387_W12.ipynb) |
 | 13 | ReLU 신경망 | 세 관측의 순전파·기울기·한 번의 갱신 계산. 500회 반복 결과 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week13/CE387_W13.ipynb) |
 | 14 | Softmax·CNN | 로짓과 확률을 구분하고 작은 O/X 영상의 합성곱·풀링 크기 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE387-big-data-analysis/week14/CE387_W14.ipynb) |
