@@ -534,11 +534,11 @@
     {
       "id": "W15a",
       "file": "CE272_W15a_Summary_QnA.pptx",
-      "source_file": "2026_S2_Hydraulics_Week15a_Summary_QnA.pptx",
-      "source_sha256": "a0345033854c5fa7544e93ccc19ddaa5d1a7351c35a8c8b43d9e716df0a7d276",
+      "source_file": "2026_S2_Hydraulics_Week15a_Summary_QnA_R1.pptx",
+      "source_sha256": "095d7f79182b732f23de57d1d176ae42234f7e9925fee2c527431f95c7d0ca2f",
       "week": 15,
       "part": "a",
-      "pages": 58,
+      "pages": 23,
       "calendar_slide": 2,
       "kind": "lesson"
     }

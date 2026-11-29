@@ -4,6 +4,6 @@
 
 원본 파일명·작성 연도는 출처 이력. 현재 학기 표기와 구분. 원본 PPTX·수강생 자료는 공개 저장소 미포함
 
-신규 `CE272_W*.ipynb`·`CE272_W*.xlsx`는 같은 원리·예제·자료에 연결한 병행 실습. 원본과 추가 조건의 구분은 S절의 자료 구분 참고
+현재 학생 실습은 [실습 목록](README.md)의 Excel 4개와 EPANET 관망 파일. 같은 문제·입력·기호로 슬라이드 예제와 연결. 이전 노트북·Excel은 [이전 자료](provenance/previous-materials/README.md)에 보관하며 학생 실습으로 연결하지 않음
 
 [셀 참조·계산 대조 기록](provenance/DATA_RECONCILIATION.md)
