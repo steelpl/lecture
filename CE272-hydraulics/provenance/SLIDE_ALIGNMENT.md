@@ -18,8 +18,8 @@
 | 05 | S02 | 마찰계수를 다시 계산하는 병렬관 | CE272_W05a_Pipe-MultiplePipes.pptx p15,16,17,18,19,20,21,22,23,24,25,26 / CE272_W05b_Pipe-MultiplePipes.pptx p6,7,8,9,10 |
 | 06 | S01 | 원본 두 폐회로의 반복 계산 | CE272_W06a_Pipe-PipeNetwork.pptx p4,5,6 |
 | 06 | S02 | EPANET 입력·단위·가정 대조 | CE272_W06a_Pipe-PipeNetwork.pptx p4,5,6,7 |
-| 07 | S01 | 단위·마찰계수·속도수두 점검 | CE272_W07a_Summary.pptx p10,14,15,17,18,19,20,21,22 |
-| 07 | S02 | 결과 검토 기록 작성 | CE272_W07a_Summary.pptx p18,19,20,21,22 |
+| 07 | S01 | 단위·마찰계수·속도수두 점검 | CE272_W07a_Summary.pptx p12,14,15,16,18,19,20,21,22,23 |
+| 07 | S02 | 결과 검토 기록 작성 | CE272_W07a_Summary.pptx p19,20,21,22,23,24 |
 | 08 | S01 | 사다리꼴 단면과 Froude 수 | CE272_W08a_Open_Channel_Flow_1.pptx p12,13,14 / CE272_W08b_Open_Channel_Flow_2.pptx p10,11,12,13,14 |
 | 08 | S02 | 2점 유속과 단면 유량 | CE272_W08b_Open_Channel_Flow_2.pptx p16,17,18 |
 | 09 | S01 | 원본 사다리꼴 등류 예제 | CE272_W09a_Uniform_Flow_1.pptx p12,13,14,15 / CE272_W09b_Uniform_Flow_2.pptx p4,8,12,14 |
@@ -29,10 +29,10 @@
 | 10 | S03 | 공액수심과 에너지 손실 | CE272_W10b_Steady_Nonuniform_Flow_2.pptx p9,19,20,21,22,23 |
 | 11 | S01 | 원본 M2·S1 수면형 판별 | CE272_W11a_Steady_Nonuniform_Flow_3.pptx p8,9,10,11,17,18,19 / CE272_W11b_Steady_Nonuniform_Flow_4.pptx p22,23,24,25,26,27,28 |
 | 11 | S02 | 저수지 입구의 통제와 S2 | CE272_W11b_Steady_Nonuniform_Flow_4.pptx p30,31,32,33,34 |
-| 12 | S01 | 원본 조건의 직접축차법 | CE272_W12a_Steady_Nonuniform_Flow_5.pptx p4,5,6,7,8 |
-| 12 | S02 | 표준축차법의 셀 참조·스텝 검토 | CE272_W12a_Steady_Nonuniform_Flow_5.pptx p9,10,11,12 |
+| 12 | S01 | 원본 조건의 직접축차법 | CE272_W12a_Steady_Nonuniform_Flow_5.pptx p4,5,6,7,8,9 |
+| 12 | S02 | 표준축차법의 셀 참조·스텝 검토 | CE272_W12a_Steady_Nonuniform_Flow_5.pptx p10,11,12,13,14,15 |
 | 12 | S03 | 차원 동차성과 Buckingham π | CE272_W12b_Dimensional_Analysis_1.pptx p16,17,18,19,20,21,22,23 |
-| 13 | S01 | 전단응력·압력경사와 Blasius 관계 | CE272_W13a_Dimensional_Analysis_2.pptx p13,14,15,16,17,18,19,20,21,22,23,24,25 / CE272_W13b_Hydraulic_Similitude_1.pptx p6,7,8,9 |
+| 13 | S01 | 전단응력·압력경사와 Blasius 관계 | CE272_W13a_Dimensional_Analysis_2.pptx p13,14,15,16,17,18,19,20,21,22,23,24,25,26,27 / CE272_W13b_Hydraulic_Similitude_1.pptx p6,7,8,9 |
 | 13 | S02 | 기하학적 상사와 시간비 | CE272_W13b_Hydraulic_Similitude_1.pptx p13,14,16 |
 | 14 | S01 | Froude 모형과 동시 상사의 한계 | CE272_W14a_Hydraulic_Model_Law.pptx p4,5,8,9,11,12,13,14,15,16,17 |
 | 14 | S02 | 왜곡모형과 Manning 조도비 | CE272_W14b_Hydraulic_Model_Test.pptx p12,13,14,15,16 |

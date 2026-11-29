@@ -421,25 +421,10 @@
     "kind": "기존 원본 예제의 검토 확장",
     "sources": [
       {
-        "file": "2026_S2_Hydraulics_Week07a_Summary.pptx",
+        "file": "2026_S2_Hydraulics_Week07a_Summary_R3.pptx",
         "pages": [
-          9,
+          11,
           13,
-          14,
-          16,
-          17,
-          18,
-          19,
-          20,
-          21
-        ]
-      }
-    ],
-    "lectures": [
-      {
-        "file": "CE272_W07a_Summary.pptx",
-        "pages": [
-          10,
           14,
           15,
           17,
@@ -448,6 +433,23 @@
           20,
           21,
           22
+        ]
+      }
+    ],
+    "lectures": [
+      {
+        "file": "CE272_W07a_Summary.pptx",
+        "pages": [
+          12,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
         ]
       }
     ]
@@ -459,13 +461,14 @@
     "kind": "종합 검토·추가 조건 변경",
     "sources": [
       {
-        "file": "2026_S2_Hydraulics_Week07a_Summary.pptx",
+        "file": "2026_S2_Hydraulics_Week07a_Summary_R3.pptx",
         "pages": [
-          17,
           18,
           19,
           20,
-          21
+          21,
+          22,
+          23
         ]
       }
     ],
@@ -473,11 +476,12 @@
       {
         "file": "CE272_W07a_Summary.pptx",
         "pages": [
-          18,
           19,
           20,
           21,
-          22
+          22,
+          23,
+          24
         ]
       }
     ]
@@ -826,13 +830,14 @@
     "kind": "원본 Step Method Excel",
     "sources": [
       {
-        "file": "2026_S2_Hydraulics_Week12a_Steady_Nonuniform_Flow_5.pptx",
+        "file": "2026_S2_Hydraulics_Week12a_Steady_Nonuniform_Flow_5_R1.pptx",
         "pages": [
           3,
           4,
           5,
           6,
-          7
+          7,
+          8
         ]
       }
     ],
@@ -844,7 +849,8 @@
           5,
           6,
           7,
-          8
+          8,
+          9
         ]
       }
     ]
@@ -856,12 +862,14 @@
     "kind": "원본 Standard 시트 대조·재계산",
     "sources": [
       {
-        "file": "2026_S2_Hydraulics_Week12a_Steady_Nonuniform_Flow_5.pptx",
+        "file": "2026_S2_Hydraulics_Week12a_Steady_Nonuniform_Flow_5_R1.pptx",
         "pages": [
-          8,
           9,
           10,
-          11
+          11,
+          12,
+          13,
+          14
         ]
       }
     ],
@@ -869,10 +877,12 @@
       {
         "file": "CE272_W12a_Steady_Nonuniform_Flow_5.pptx",
         "pages": [
-          9,
           10,
           11,
-          12
+          12,
+          13,
+          14,
+          15
         ]
       }
     ]
@@ -934,7 +944,9 @@
           21,
           22,
           23,
-          24
+          24,
+          25,
+          26
         ]
       },
       {
@@ -963,7 +975,9 @@
           22,
           23,
           24,
-          25
+          25,
+          26,
+          27
         ]
       },
       {
