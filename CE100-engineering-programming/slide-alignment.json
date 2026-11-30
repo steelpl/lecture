@@ -120,7 +120,7 @@
       ],
       "unchanged_original_code_cells": 18,
       "teaching_pptx": "CE100_W03b_DataType2.pptx",
-      "teaching_slide_count": 36,
+      "teaching_slide_count": 37,
       "lecture": "CE100_W03b_DataType2.pptx"
     },
     {
@@ -245,7 +245,7 @@
       ],
       "unchanged_original_code_cells": 25,
       "teaching_pptx": "CE100_W04b_Function.pptx",
-      "teaching_slide_count": 21,
+      "teaching_slide_count": 22,
       "lecture": "CE100_W04b_Function.pptx"
     },
     {
@@ -387,7 +387,7 @@
       ],
       "unchanged_original_code_cells": 18,
       "teaching_pptx": "CE100_W05a_InOut.pptx",
-      "teaching_slide_count": 20,
+      "teaching_slide_count": 21,
       "lecture": "CE100_W05a_InOut.pptx"
     },
     {
@@ -484,7 +484,7 @@
       ],
       "unchanged_original_code_cells": 23,
       "teaching_pptx": "CE100_W05b_Class.pptx",
-      "teaching_slide_count": 23,
+      "teaching_slide_count": 24,
       "lecture": "CE100_W05b_Class.pptx"
     },
     {
@@ -585,7 +585,7 @@
       ],
       "unchanged_original_code_cells": 7,
       "teaching_pptx": "CE100_W06a_MdlPackage.pptx",
-      "teaching_slide_count": 19,
+      "teaching_slide_count": 17,
       "lecture": "CE100_W06a_MdlPackage.pptx"
     },
     {
@@ -668,7 +668,7 @@
       ],
       "unchanged_original_code_cells": 29,
       "teaching_pptx": "CE100_W06b_Exception.pptx",
-      "teaching_slide_count": 16,
+      "teaching_slide_count": 17,
       "lecture": "CE100_W06b_Exception.pptx"
     },
     {
@@ -882,7 +882,7 @@
       ],
       "unchanged_original_code_cells": 23,
       "teaching_pptx": "CE100_W09a_Lib1.pptx",
-      "teaching_slide_count": 32,
+      "teaching_slide_count": 33,
       "lecture": "CE100_W09a_Lib1.pptx"
     },
     {
@@ -1022,7 +1022,7 @@
       ],
       "unchanged_original_code_cells": 53,
       "teaching_pptx": "CE100_W09b_Lib2_numpy.pptx",
-      "teaching_slide_count": 6,
+      "teaching_slide_count": 8,
       "lecture": "CE100_W09b_Lib2_numpy.pptx"
     },
     {
@@ -1161,7 +1161,7 @@
       ],
       "unchanged_original_code_cells": 29,
       "teaching_pptx": "CE100_W10a_Lib3_pandas.pptx",
-      "teaching_slide_count": 6,
+      "teaching_slide_count": 8,
       "lecture": "CE100_W10a_Lib3_pandas.pptx"
     },
     {
@@ -1285,7 +1285,7 @@
       ],
       "unchanged_original_code_cells": 14,
       "teaching_pptx": "CE100_W10b_Lib3_matplotlib.pptx",
-      "teaching_slide_count": 6,
+      "teaching_slide_count": 8,
       "lecture": "CE100_W10b_Lib3_matplotlib.pptx"
     },
     {
@@ -1400,7 +1400,7 @@
       ],
       "unchanged_original_code_cells": 11,
       "teaching_pptx": "CE100_W12b_ProgPrtc4.pptx",
-      "teaching_slide_count": 10,
+      "teaching_slide_count": 11,
       "lecture": "CE100_W12b_ProgPrtc4.pptx"
     },
     {
@@ -1446,7 +1446,7 @@
       ],
       "unchanged_original_code_cells": 2,
       "teaching_pptx": "CE100_W13b_RegExp1.pptx",
-      "teaching_slide_count": 19,
+      "teaching_slide_count": 20,
       "lecture": "CE100_W13b_RegExp1.pptx"
     },
     {
@@ -1497,7 +1497,7 @@
       "changes": [],
       "unchanged_original_code_cells": 8,
       "teaching_pptx": "CE100_W14a_RegExp2.pptx",
-      "teaching_slide_count": 19,
+      "teaching_slide_count": 20,
       "lecture": "CE100_W14a_RegExp2.pptx"
     },
     {
