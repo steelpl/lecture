@@ -59,9 +59,9 @@
       "pages": 5
     },
     {
-      "file": "2026_S2_Hydraulics_Week07a_Summary.pptx",
-      "sha256": "81a672a0136a1f80741129c48f308e094bf16deee5cc28042e9f483142ab69d1",
-      "pages": 22
+      "file": "2026_S2_Hydraulics_Week07a_Summary_R3.pptx",
+      "sha256": "9a801696add722735c8561a4bc3574959b159c133bce1b7d7ddbe94cec2d68c8",
+      "pages": 24
     },
     {
       "file": "2026_S2_Hydraulics_Week08a_Open_Channel_Flow_1.pptx",
@@ -100,28 +100,28 @@
     },
     {
       "file": "2026_S2_Hydraulics_Week11a_Steady_Nonuniform_Flow_3.pptx",
-      "sha256": "15e9cfa316bffc88bb3bc3998bc45fbed0902726bc0f1597283a0012bc9504de",
+      "sha256": "c9943532361e37bf143f35bb5c9cd31fd358f83a1e3cfaa48005e383953cd750",
       "pages": 23
     },
     {
       "file": "2026_S2_Hydraulics_Week11b_Steady_Nonuniform_Flow_4.pptx",
-      "sha256": "d98fbffa2ba2d2cb2fbea70058099b10e0f55bed9b34b2873bd8680290ac661d",
+      "sha256": "84f3a55d36c1d3a809f5c4c9dc36431f9cc347a3b1482e1c5015b5b979f55a7c",
       "pages": 34
     },
     {
-      "file": "2026_S2_Hydraulics_Week12a_Steady_Nonuniform_Flow_5.pptx",
-      "sha256": "2567a499a90031a519170299d9d25fec6041874cce2d9f9ffa2a1b9bea4c6495",
-      "pages": 12
+      "file": "2026_S2_Hydraulics_Week12a_Steady_Nonuniform_Flow_5_R1.pptx",
+      "sha256": "5984d305caae290a3e4492c518df622dc8c1174a8d881e4772de745147acd8c3",
+      "pages": 15
     },
     {
       "file": "2026_S2_Hydraulics_Week12b_Dimensional_Analysis_1.pptx",
-      "sha256": "7d82a480ec99b6b5e6ce9aac45498e8037e692f158811c43a0a996b10b743e5a",
+      "sha256": "e692b192c26a41c23b55d1a47210b5916ac49e49fca4ffd19de56f1c5f41d30d",
       "pages": 23
     },
     {
       "file": "2026_S2_Hydraulics_Week13a_Dimensional_Analysis_2.pptx",
-      "sha256": "6acba94b90a164271e133e55fbe7b1395488783263bab9279b3298913c7a5e72",
-      "pages": 31
+      "sha256": "e3183d68318e1a7d5f15e042f3d07645d6d7bb25401e857588a937143b6a0930",
+      "pages": 33
     },
     {
       "file": "2026_S2_Hydraulics_Week13b_Hydraulic_Similitude_1.pptx",
@@ -130,7 +130,7 @@
     },
     {
       "file": "2026_S2_Hydraulics_Week14a_Hydraulic_Model_Law.pptx",
-      "sha256": "2f291e2804652da1b6a8c6d99d966d244a0f60f0c6a53aa6c5d440fa62be8ff6",
+      "sha256": "6d431b086b4e20c9b5a21e13d7f61c571047d69c492241301b0158070dcde036",
       "pages": 27
     },
     {
@@ -139,9 +139,9 @@
       "pages": 20
     },
     {
-      "file": "2026_S2_Hydraulics_Week15a_Summary_QnA.pptx",
-      "sha256": "a0345033854c5fa7544e93ccc19ddaa5d1a7351c35a8c8b43d9e716df0a7d276",
-      "pages": 58
+      "file": "2026_S2_Hydraulics_Week15a_Summary_QnA_R1.pptx",
+      "sha256": "095d7f79182b732f23de57d1d176ae42234f7e9925fee2c527431f95c7d0ca2f",
+      "pages": 23
     }
   ],
   "practice_plan": "practice-plan.json"
