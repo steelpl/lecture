@@ -2,10 +2,10 @@
 
 ### [What does a DEM represent?](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE776-climate-change-carbon-water-cycle/week05/CE776_W05a_dem.ipynb)
 
-Inspect an SRTM elevation map and regional mean near Seoul.
+Inspect the SRTM elevation model near Seoul, derive slope, and compare one point with regional statistics.
 
 ### [Reflectance or display color?](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE776-climate-change-carbon-water-cycle/week05/CE776_W05b_reflectance.ipynb)
 
-Change the display range of the same Landsat image and compare its regional mean reflectance.
+Filter Landsat 8 scenes, convert them to masked reflectance, and compare a composite under different display settings and with and without the cloud mask.
 
 [Course materials](../README.md) · [Course information](../CURRENT_OFFERING.md)

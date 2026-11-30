@@ -26,6 +26,22 @@ Learning goal: define a research question → select suitable data and methods �
 
 Practice is provided only for the sessions listed above. Python basics are optional. The quantile-regression notebook is an alternative to Excel Solver; completing both is unnecessary.
 
+## Earth Engine skills path (weeks 5–8)
+
+The GEE notebooks form one sequence. Each introduces new tools and reuses earlier ones without explaining them again; the first cell of every notebook lists what is new and what is carried forward. Work through them in order.
+
+| Notebook | New Earth Engine skills |
+|---|---|
+| W05a · DEM | project setup and initialization; images and metadata; geometries; a derived image (slope); `reduceRegion`; maps |
+| W05b · Reflectance | image collections and filters; scale and offset; QA bit masks; `map`; median composites; display parameters |
+| W06a · Zonal statistics | feature collections; `reduceRegions`; calculation scale and pixel counts; explicit aggregation; table export |
+| W06b · Clusters | the course Sentinel-2 composite with SCL masking; sampling; k-means; grouped reducers |
+| W07a · NDVI | per-image indices and date bands; `qualityMosaic`; time series at points |
+| W07b · Classification | stratified sampling; random forest; confusion matrix; band importance |
+| W08a · Precipitation | sums and valid counts over time; histograms; monthly aggregation on the server |
+| W08b · Land cover | pixel area and area per class |
+| W08b · Water | thresholds; areas of several masks; comparison with references; image export |
+
 Start with the goals, principle and task in each activity. Each notebook ends with a check, a problem to solve yourself and a judgement question. Explain how the results relate to the concept and its assumptions.
 
 Lecture PPTX files are maintained in the local common-materials folder. Class dates, times and deadlines are managed separately. Observation and publication years remain unchanged.

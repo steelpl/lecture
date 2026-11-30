@@ -19,6 +19,6 @@ Colab resources and session limits may vary. A GPU is unnecessary for these acti
 | Slow map | Check the computation region and scale; start with a small area. |
 | Oversized query | Request small summary statistics instead of calling `getInfo()` on an entire image. |
 
-The notebooks do not automatically mount a personal Drive, save EE assets or export data. Server objects describe computations; `getInfo()` and map display trigger requests.
+The notebooks do not mount a personal Drive or save EE assets. The export cells in W06a and W08b are off by default (`RUN_EXPORT = False`); switching one on queues a task that writes a file to your Google Drive. Server objects describe computations; `getInfo()` and map display trigger requests.
 
 The years 2000, 2020 and 2023 identify fixed observation examples. Do not replace them when the teaching year changes.
