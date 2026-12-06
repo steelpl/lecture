@@ -62,3 +62,7 @@ CE776 is taught in English; its course materials and pages use English.
 - 실습 파일: `week01-topic.ipynb`, `week01-topic.xlsx`처럼 주차와 주제를 함께 표기
 - 실습용 파일과 해설을 구분할 때: `week01-topic-student.ipynb`, `week01-topic-solution.ipynb`처럼 용도를 덧붙임. Excel 파일에도 같은 규칙을 적용
 - 입력 데이터: 해당 주차의 `data/` 폴더에 저장하고 실습 파일에서 사용하는 경로를 안내
+
+## 라이선스
+
+이 저장소의 코드와 강의자료는 [MIT License](LICENSE)를 따름. 외부 데이터와 그림은 원래 라이선스를 따르며, 출처는 각 자료에 표기함.
