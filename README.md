@@ -1,5 +1,9 @@
 # Lecture
 
+<p align="center">
+  <img src=".github/assets/lecture-banner.svg" alt="개념 → 계산 → 해석의 실습 흐름과 학부 1학기·2학기, 대학원 과목 구성" width="100%">
+</p>
+
 담당 강의의 **주차별 실습 자료**를 관리하는 저장소. Google Colab에서 사용하는 Jupyter 노트북(`.ipynb`), Excel 실습 파일(`.xlsx`), 실습에 필요한 데이터를 강의별·주차별로 정리
 
 ## 공통 수업 방침
