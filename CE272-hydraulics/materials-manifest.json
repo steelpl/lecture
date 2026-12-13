@@ -135,13 +135,13 @@
     },
     {
       "file": "2026_S2_Hydraulics_Week14b_Hydraulic_Model_Test.pptx",
-      "sha256": "9601a6d9661fec4fe981c33a85c12a18cabf51277ce98e3e9812c54cc5624c14",
+      "sha256": "6cab23b98c94e35c9ea61394fbf31d2683fcbf211521cff3adbecf630af786f5",
       "pages": 20
     },
     {
-      "file": "2026_S2_Hydraulics_Week15a_Summary_QnA_R1.pptx",
-      "sha256": "095d7f79182b732f23de57d1d176ae42234f7e9925fee2c527431f95c7d0ca2f",
-      "pages": 23
+      "file": "2026_S2_Hydraulics_Week15a_Summary_QnA_R2.pptx",
+      "sha256": "cfbc4fa610a2322b144bbd5cd32c8f052c517604858f57a4c2bb33185871ddbd",
+      "pages": 24
     }
   ],
   "practice_plan": "practice-plan.json"
