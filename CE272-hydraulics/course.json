@@ -524,7 +524,7 @@
       "id": "W14b",
       "file": "CE272_W14b_Hydraulic_Model_Test.pptx",
       "source_file": "2026_S2_Hydraulics_Week14b_Hydraulic_Model_Test.pptx",
-      "source_sha256": "9601a6d9661fec4fe981c33a85c12a18cabf51277ce98e3e9812c54cc5624c14",
+      "source_sha256": "6cab23b98c94e35c9ea61394fbf31d2683fcbf211521cff3adbecf630af786f5",
       "week": 14,
       "part": "b",
       "pages": 20,
@@ -534,11 +534,11 @@
     {
       "id": "W15a",
       "file": "CE272_W15a_Summary_QnA.pptx",
-      "source_file": "2026_S2_Hydraulics_Week15a_Summary_QnA_R1.pptx",
-      "source_sha256": "095d7f79182b732f23de57d1d176ae42234f7e9925fee2c527431f95c7d0ca2f",
+      "source_file": "2026_S2_Hydraulics_Week15a_Summary_QnA_R2.pptx",
+      "source_sha256": "cfbc4fa610a2322b144bbd5cd32c8f052c517604858f57a4c2bb33185871ddbd",
       "week": 15,
       "part": "a",
-      "pages": 23,
+      "pages": 24,
       "calendar_slide": 2,
       "kind": "lesson"
     }
