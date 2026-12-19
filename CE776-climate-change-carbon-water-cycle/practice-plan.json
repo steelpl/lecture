@@ -162,6 +162,16 @@
       "optional": false,
       "url": "https://github.com/steelpl/lecture/blob/main/CE776-climate-change-carbon-water-cycle/week14/CE776_W14b_DataMerging.xlsx",
       "session": "W14b"
+    },
+    {
+      "week": 14,
+      "file": "week14/CE776_W14b_merging_camels.ipynb",
+      "title": "Reference-free merging with real precipitation data",
+      "task": "Apply MSE decomposition, TC, NC and EV/SNR-opt/maxR weights to three precipitation products in four CAMELS basins.",
+      "format": "Colab",
+      "optional": true,
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE776-climate-change-carbon-water-cycle/week14/CE776_W14b_merging_camels.ipynb",
+      "session": "W14b"
     }
   ],
   "lecture_bindings": {

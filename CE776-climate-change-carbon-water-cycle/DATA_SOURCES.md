@@ -8,6 +8,7 @@
 | CHIRPS v2 Final Daily | Daily precipitation in 2020; mm/day, 0.05° | [UCSB CHG](https://developers.google.com/earth-engine/datasets/catalog/UCSB-CHG_CHIRPS_DAILY) |
 | WorldCover v100 | Categorical map for 2020, 10 m; ESA WorldCover Consortium, CC BY 4.0 | [ESA](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) |
 | JRC Global Surface Water 1.4 | Water occurrence (%) over 1984–2021; not present-day ground truth | [EC JRC](https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_GlobalSurfaceWater) |
+| CAMELS basin-mean forcing (Daymet, Maurer, NLDAS) | Daily precipitation for four US basins, 2000–2002, week 14 data-merging notebook | [Newman et al., 2015](https://doi.org/10.5194/hess-19-209-2015); subset from [NeuralHydrology test data](https://github.com/neuralhydrology/neuralhydrology) |
 | Monte Carlo, ANOVA, quantile regression and data merging | Instructor-provided examples; 102 positive precipitation observations from 2023; TC includes synthetic truth | Guide sheet in each workbook |
 
 The precipitation–temperature file does not identify its station or detailed collection method. Do not infer missing metadata. Verify the original metadata before drawing regional climate conclusions beyond this teaching example.
