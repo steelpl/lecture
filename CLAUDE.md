@@ -10,8 +10,8 @@
 - `CE100`·`CE202`·`CE272`·`CE273`·`CE387`·`CE776` 과목 폴더: `course.json`, `COURSE_PLAN.md`, `practice-plan.json`, `materials-manifest.json`, `weekNN/README.md`, `provenance/`
 - `offerings/<학기>/semester.json`: 학기 날짜·요일·영상강의 대체일·평가. 학기 정보는 여기에만 둔다
 - `CURRENT_OFFERING.md`: 현재 학기 연결. `tools/semester.py`가 갱신
-- `tools/`: 학기 생성(`semester.py`), 슬라이드 공통본 가져오기(`course_master.py`), 검수된 슬라이드 패치(`slide_patch.py`, `teaching_clarity.py`), README 배너(`readme_banner.py`), 회귀 검사(`check_reuse.py`)
-- 슬라이드 PPTX·PDF 원본은 저장소가 아니라 교수자 로컬 `OneDrive\02.수업\강의자료`에 있다. 클라우드 세션에서는 PPTX를 열거나 렌더링해 검수했다고 보고하지 않는다
+- `tools/`: 학기 생성(`semester.py`), 슬라이드 공통본 가져오기(`course_master.py`, 강의자료 백업 목록 갱신), 검수된 슬라이드 패치(`slide_patch.py`, `teaching_clarity.py`), README 배너(`readme_banner.py`), 회귀 검사(`check_reuse.py`)
+- 슬라이드 PPTX는 저장소에 없다. 작업본은 교수자 로컬 `OneDrive\02.수업\<연도>\<n>학기\…\1.강의슬라이드\`(`<연도>_S<학기>_<과목약칭>_Wk…`), `OneDrive\02.수업\강의자료`는 학수번호 이름(`<코드>_W…`)의 최신 정본 백업이다(TEACHING_POLICY.md `학기 슬라이드와 강의자료 백업`). 클라우드 세션에서는 PPTX를 열거나 렌더링해 검수했다고 보고하지 않는다
 
 ## 명령
 
