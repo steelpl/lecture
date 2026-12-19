@@ -121,40 +121,40 @@
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week10/EP_W10b_matplotlib.ipynb"
     },
     {
-      "week": 12,
-      "file": "week12/EP_W12b_pb.ipynb",
-      "title": "환경 자료 집계",
-      "task": "강의의 대기질·강우·지하수 CSV에서 기간·지역 조건으로 자료 선택",
+      "week": 11,
+      "file": "week11/EP_W11.ipynb",
+      "title": "명세와 시험·여러 파일",
+      "task": "강수일 함수를 명세와 assert로 고치고, 연도별 파일 4개로 요약 표를 만들어 전체 합계와 대조",
       "format": "Colab",
       "optional": false,
-      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12b_pb.ipynb"
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week11/EP_W11.ipynb"
+    },
+    {
+      "week": 12,
+      "file": "week12/EP_W12.ipynb",
+      "title": "관측자료 점검·요약",
+      "task": "시애틀 일자료의 기간·결측·범위·모순을 점검하고 월·연 요약, 최장 무강수 기간, 그래프 작성",
+      "format": "Colab",
+      "optional": false,
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12.ipynb"
     },
     {
       "week": 13,
-      "file": "week13/EngProg_RegExp.ipynb",
-      "title": "문자열 치환",
-      "task": "반복문과 정규표현식의 치환 결과 비교",
+      "file": "week13/EP_W13.ipynb",
+      "title": "디버깅·정규표현식",
+      "task": "오류 메시지와 반례로 버그를 찾고, 정규표현식으로 기록에서 값을 꺼내고 바꾸기",
       "format": "Colab",
       "optional": false,
-      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EngProg_RegExp.ipynb"
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EP_W13.ipynb"
     },
     {
       "week": 14,
-      "file": "week14/EP_W14a.ipynb",
-      "title": "정규표현식 검색",
-      "task": "패턴과 검색 옵션에 따른 일치 결과 비교",
+      "file": "week14/EP_W14.ipynb",
+      "title": "코드 검토·미니 프로젝트",
+      "task": "받은 코드를 시험과 다른 계산으로 검증하고, 세 질문에 답하는 분석과 해석 작성",
       "format": "Colab",
       "optional": false,
-      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14a.ipynb"
-    },
-    {
-      "week": 14,
-      "file": "week14/EP_W14b.ipynb",
-      "title": "그룹·치환",
-      "task": "경계·그룹·치환으로 필요한 문자열 추출",
-      "format": "Colab",
-      "optional": false,
-      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14b.ipynb"
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14.ipynb"
     }
   ],
   "lecture_bindings": {
@@ -252,34 +252,54 @@
         "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week10/EP_W10b_matplotlib.ipynb#scrollTo=line"
       }
     ],
-    "CE100_W11a_ProgPrtc1.pptx": [],
-    "CE100_W11b_ProgPrtc2.pptx": [],
-    "CE100_W12a_ProgPrtc3.pptx": [],
-    "CE100_W12b_ProgPrtc4.pptx": [
+    "CE100_W15a_Review.pptx": [],
+    "CE100_W11a_SpecTest.pptx": [
       {
-        "text": "환경 자료의 조건별 집계",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12b_pb.ipynb#scrollTo=air-quality"
+        "text": "명세와 시험 사례",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week11/EP_W11.ipynb#scrollTo=spec"
       }
     ],
-    "CE100_W13a_ProgPrtc5.pptx": [],
-    "CE100_W13b_RegExp1.pptx": [
+    "CE100_W11b_Files.pptx": [
       {
-        "text": "문자열 치환: 두 방법 비교",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EngProg_RegExp.ipynb#scrollTo=without-regex"
+        "text": "여러 파일 읽기",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week11/EP_W11.ipynb#scrollTo=files"
       }
     ],
-    "CE100_W14a_RegExp2.pptx": [
+    "CE100_W12a_ObsData.pptx": [
       {
-        "text": "정규표현식 검색",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14a.ipynb#scrollTo=matching"
+        "text": "읽기와 점검",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12.ipynb#scrollTo=read"
       }
     ],
-    "CE100_W14b_RegExp3.pptx": [
+    "CE100_W12b_Summary.pptx": [
       {
-        "text": "문자열 경계·그룹·치환",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14b.ipynb#scrollTo=anchors"
+        "text": "월·연 요약과 그래프",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12.ipynb#scrollTo=monthly"
       }
     ],
-    "CE100_W15a_Review.pptx": []
+    "CE100_W13a_Debug.pptx": [
+      {
+        "text": "디버깅",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EP_W13.ipynb#scrollTo=errors"
+      }
+    ],
+    "CE100_W13b_RegExp.pptx": [
+      {
+        "text": "정규표현식",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EP_W13.ipynb#scrollTo=regex"
+      }
+    ],
+    "CE100_W14a_AICoding.pptx": [
+      {
+        "text": "받은 코드 검토",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14.ipynb#scrollTo=review"
+      }
+    ],
+    "CE100_W14b_MiniProject.pptx": [
+      {
+        "text": "미니 프로젝트",
+        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14.ipynb#scrollTo=project"
+      }
+    ]
   }
 }

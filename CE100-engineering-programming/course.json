@@ -159,12 +159,12 @@
       "sessions": [
         {
           "id": "W11a",
-          "topic": "퀴즈 #3·프로그래밍 연습 (1)",
+          "topic": "퀴즈 #3·문제 명세와 검증",
           "kind": "lesson"
         },
         {
           "id": "W11b",
-          "topic": "프로그래밍 연습 (2)",
+          "topic": "여러 파일 다루기",
           "kind": "lesson"
         }
       ]
@@ -174,12 +174,12 @@
       "sessions": [
         {
           "id": "W12a",
-          "topic": "프로그래밍 연습 (3)",
+          "topic": "관측자료 읽기와 점검",
           "kind": "lesson"
         },
         {
           "id": "W12b",
-          "topic": "프로그래밍 연습 (4)",
+          "topic": "자료 요약과 그래프",
           "kind": "lesson"
         }
       ]
@@ -189,12 +189,12 @@
       "sessions": [
         {
           "id": "W13a",
-          "topic": "프로그래밍 연습 (5)",
+          "topic": "디버깅과 테스트",
           "kind": "lesson"
         },
         {
           "id": "W13b",
-          "topic": "정규표현식 (1)",
+          "topic": "정규표현식",
           "kind": "lesson"
         }
       ]
@@ -204,12 +204,12 @@
       "sessions": [
         {
           "id": "W14a",
-          "topic": "정규표현식 (2)",
+          "topic": "AI와 함께 문제 풀기",
           "kind": "lesson"
         },
         {
           "id": "W14b",
-          "topic": "정규표현식 (3)",
+          "topic": "미니 프로젝트",
           "kind": "lesson"
         }
       ]
@@ -388,23 +388,23 @@
     },
     {
       "id": "W11a",
-      "file": "CE100_W11a_ProgPrtc1.pptx",
+      "file": "CE100_W11a_SpecTest.pptx",
       "week": 11,
       "part": "a",
-      "pages": 21,
+      "pages": 14,
       "calendar_slide": 2
     },
     {
       "id": "W11b",
-      "file": "CE100_W11b_ProgPrtc2.pptx",
+      "file": "CE100_W11b_Files.pptx",
       "week": 11,
       "part": "b",
-      "pages": 22,
+      "pages": 14,
       "calendar_slide": 2
     },
     {
       "id": "W12a",
-      "file": "CE100_W12a_ProgPrtc3.pptx",
+      "file": "CE100_W12a_ObsData.pptx",
       "week": 12,
       "part": "a",
       "pages": 12,
@@ -412,42 +412,42 @@
     },
     {
       "id": "W12b",
-      "file": "CE100_W12b_ProgPrtc4.pptx",
+      "file": "CE100_W12b_Summary.pptx",
       "week": 12,
       "part": "b",
-      "pages": 8,
+      "pages": 13,
       "calendar_slide": 2
     },
     {
       "id": "W13a",
-      "file": "CE100_W13a_ProgPrtc5.pptx",
+      "file": "CE100_W13a_Debug.pptx",
       "week": 13,
       "part": "a",
-      "pages": 12,
+      "pages": 11,
       "calendar_slide": 2
     },
     {
       "id": "W13b",
-      "file": "CE100_W13b_RegExp1.pptx",
+      "file": "CE100_W13b_RegExp.pptx",
       "week": 13,
       "part": "b",
-      "pages": 18,
+      "pages": 12,
       "calendar_slide": 2
     },
     {
       "id": "W14a",
-      "file": "CE100_W14a_RegExp2.pptx",
+      "file": "CE100_W14a_AICoding.pptx",
       "week": 14,
       "part": "a",
-      "pages": 18,
+      "pages": 11,
       "calendar_slide": 2
     },
     {
       "id": "W14b",
-      "file": "CE100_W14b_RegExp3.pptx",
+      "file": "CE100_W14b_MiniProject.pptx",
       "week": 14,
       "part": "b",
-      "pages": 19,
+      "pages": 10,
       "calendar_slide": 2
     },
     {
@@ -455,7 +455,7 @@
       "file": "CE100_W15a_Review.pptx",
       "week": 15,
       "part": "a",
-      "pages": 22,
+      "pages": 18,
       "calendar_slide": 2
     }
   ]

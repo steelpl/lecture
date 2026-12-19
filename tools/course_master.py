@@ -306,7 +306,7 @@ def main():
     parser.add_argument('--destination', type=Path, required=True, help='연도 없는 공통 자료 폴더')
     parser.add_argument('--courses', nargs='+')
     parser.add_argument('--export-pdf', action='store_true')
-    parser.add_argument('--sync-practice', action='store_true', help='관리 중인 실습 파일의 변경분만 동기화. 로컬 수정본 보존')
+    parser.add_argument('--sync-practice', action='store_true', help='사용 안 함(2026-12-19부터 실습자료는 GitHub에서만 관리)')
     args = parser.parse_args()
     records, pending = {}, []
     configs = sorted(ROOT.glob('CE*/course.json'))
@@ -327,13 +327,13 @@ def main():
         report_path = slides / '_master_manifest.json'
         report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.exists() else {'files': {}}
         # Copy operations separately. All semester updates remain outside the learning master.
-        operations = ('# Course information\n\n[Class arrangements and deadlines](2.실습자료/CURRENT_OFFERING.md)\n') if english else '# 학기 운영안내\n\n[현재 학기](../현재학기.md)\n'
+        operations = ('# Course information\n\n[Class arrangements and deadlines](' + operations_url + ')\n') if english else '# 학기 운영안내\n\n[현재 학기](../현재학기.md)\n'
         (target / 'CURRENT_OFFERING.md').write_text(operations, encoding='utf-8')
         policy = config.parent / 'TEACHING_POLICY.md'
         if english and policy.exists():
             policy_text = policy.read_text(encoding='utf-8')
             for name in ['STUDY_GUIDE.md', 'README.md', 'CURRENT_OFFERING.md']:
-                policy_text = policy_text.replace('(' + name + ')', '(2.실습자료/' + name + ')')
+                policy_text = policy_text.replace('(' + name + ')', '(' + 'https://github.com/steelpl/lecture/blob/main/' + config.parent.name + '/' + name + ')')
             (target / 'TEACHING_POLICY.md').write_text(policy_text, encoding='utf-8')
         else:
             shutil.copy2(policy if policy.exists() else ROOT / 'TEACHING_POLICY.md', target / 'TEACHING_POLICY.md')
@@ -364,9 +364,9 @@ def main():
             report['files'][lecture['file']] = record
             # Checkpoint each imported deck, so an interrupted first import can resume safely.
             save_manifest(report_path, report)
-        practice = target / '2.실습자료'
-        practice.mkdir(exist_ok=True)
-        sync_practice(config.parent, practice, report, target / '_검수기록' / '실습정리', args.sync_practice)
+        # 실습자료(노트북·Excel)는 GitHub steelpl/lecture에만 둔다(2026-12-19 교수자 결정). 강의자료에 2.실습자료를 만들지 않음
+        if args.sync_practice:
+            print('--sync-practice는 더 이상 쓰지 않음: 실습자료는 GitHub에서 관리')
         practice_plan_path = config.parent / 'practice-plan.json'
         practice_bindings = json.loads(practice_plan_path.read_text(encoding='utf-8')).get('lecture_bindings', {}) if practice_plan_path.exists() else {}
         fresh_pdf = any((slides / entry['file'].replace('.pptx', '.pdf')).exists() and
