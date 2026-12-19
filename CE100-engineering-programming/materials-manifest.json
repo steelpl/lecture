@@ -294,7 +294,7 @@
       "source_lecture": "2026_S1_EngProg_Wk12b_ProgPrtc4.pptx",
       "source_link": "https://colab.research.google.com/drive/1x-sJmp-3FQgysGmZkekr3x7AYzjDODmY?usp=sharing",
       "drive_file_id": "1x-sJmp-3FQgysGmZkekr3x7AYzjDODmY",
-      "path": "week12/EP_W12b_pb.ipynb",
+      "path": "provenance/previous-materials/week12/EP_W12b_pb.ipynb",
       "week": 12,
       "source_slide": 8,
       "sha256": "3807ce187ea3a2e5325ae3d7ac73c70e19b98c791ac532cb31cf30bbe372ffeb",
@@ -312,15 +312,16 @@
         "adjusted_original_cells": 5,
         "section_count": 4
       },
-      "teaching_lecture": "CE100_W12b_ProgPrtc4.pptx",
-      "purpose": "강의의 대기질·강우·지하수 CSV에서 기간·지역 조건으로 자료 선택"
+      "teaching_lecture": "_원본보관_2026-12/CE100_W12b_ProgPrtc4.pptx",
+      "purpose": "강의의 대기질·강우·지하수 CSV에서 기간·지역 조건으로 자료 선택",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     },
     {
       "original_name": "EngProg_RegExp.ipynb",
       "source_lecture": "2026_S1_EngProg_Wk13b_RegExp1.pptx",
       "source_link": "https://colab.research.google.com/drive/1RGAEz2o3LvJZFcUpWWJoZbYG-q7VywQJ?usp=sharing",
       "drive_file_id": "1RGAEz2o3LvJZFcUpWWJoZbYG-q7VywQJ",
-      "path": "week13/EngProg_RegExp.ipynb",
+      "path": "provenance/previous-materials/week13/EngProg_RegExp.ipynb",
       "week": 13,
       "source_slide": 5,
       "sha256": "a529f666c2fc462323b50371a8444b356aab80233e950774497494fb59423c3f",
@@ -338,15 +339,16 @@
         "adjusted_original_cells": 1,
         "section_count": 2
       },
-      "teaching_lecture": "CE100_W13b_RegExp1.pptx",
-      "purpose": "반복문과 정규표현식의 치환 결과 비교"
+      "teaching_lecture": "_원본보관_2026-12/CE100_W13b_RegExp1.pptx",
+      "purpose": "반복문과 정규표현식의 치환 결과 비교",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     },
     {
       "original_name": "EP_W14a.ipynb",
       "source_lecture": "2026_S1_EngProg_Wk14a_RegExp2.pptx",
       "source_link": "https://drive.google.com/file/d/1UPx8kfHdd_nd34RnNyMfrJt-09NzhsgG/view?usp=sharing",
       "drive_file_id": "1UPx8kfHdd_nd34RnNyMfrJt-09NzhsgG",
-      "path": "week14/EP_W14a.ipynb",
+      "path": "provenance/previous-materials/week14/EP_W14a.ipynb",
       "week": 14,
       "source_slide": 16,
       "sha256": "4cd509ade11d1b9e617411c3e708ad00c98c6aded11940ffefdf1b128167f473",
@@ -364,15 +366,16 @@
         "adjusted_original_cells": 0,
         "section_count": 2
       },
-      "teaching_lecture": "CE100_W14a_RegExp2.pptx",
-      "purpose": "패턴과 검색 옵션에 따른 일치 결과 비교"
+      "teaching_lecture": "_원본보관_2026-12/CE100_W14a_RegExp2.pptx",
+      "purpose": "패턴과 검색 옵션에 따른 일치 결과 비교",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     },
     {
       "original_name": "EP_W14b.ipynb",
       "source_lecture": "2026_S1_EngProg_Wk14b_RegExp3.pptx",
       "source_link": "https://drive.google.com/file/d/1M5CjjLPpJqrQH4ahBtLc_dVz9LHWgigT/view?usp=sharing",
       "drive_file_id": "1M5CjjLPpJqrQH4ahBtLc_dVz9LHWgigT",
-      "path": "week14/EP_W14b.ipynb",
+      "path": "provenance/previous-materials/week14/EP_W14b.ipynb",
       "week": 14,
       "source_slide": 7,
       "sha256": "ec65f9dac8393625fd42fdab687aa2a095f85dd3dd4b0f592162ee25a4c75765",
@@ -390,8 +393,53 @@
         "adjusted_original_cells": 5,
         "section_count": 5
       },
-      "teaching_lecture": "CE100_W14b_RegExp3.pptx",
-      "purpose": "경계·그룹·치환으로 필요한 문자열 추출"
+      "teaching_lecture": "_원본보관_2026-12/CE100_W14b_RegExp3.pptx",
+      "purpose": "경계·그룹·치환으로 필요한 문자열 추출",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
+    },
+    {
+      "path": "week11/EP_W11.ipynb",
+      "title": "명세와 시험·여러 파일",
+      "purpose": "강수일 함수를 명세와 assert로 고치고, 연도별 파일 4개로 요약 표를 만들어 전체 합계와 대조",
+      "created": "2026-12-17",
+      "data": "week12/data/seattle_weather.csv (NOAA 공개자료, vega-datasets 0.9.0 seattle-weather)",
+      "teaching_lecture": [
+        "CE100_W11a_SpecTest.pptx",
+        "CE100_W11b_Files.pptx"
+      ]
+    },
+    {
+      "path": "week12/EP_W12.ipynb",
+      "title": "관측자료 점검·요약",
+      "purpose": "시애틀 일자료의 기간·결측·범위·모순을 점검하고 월·연 요약, 최장 무강수 기간, 그래프 작성",
+      "created": "2026-12-17",
+      "data": "week12/data/seattle_weather.csv (NOAA 공개자료, vega-datasets 0.9.0 seattle-weather)",
+      "teaching_lecture": [
+        "CE100_W12a_ObsData.pptx",
+        "CE100_W12b_Summary.pptx"
+      ]
+    },
+    {
+      "path": "week13/EP_W13.ipynb",
+      "title": "디버깅·정규표현식",
+      "purpose": "오류 메시지와 반례로 버그를 찾고, 정규표현식으로 기록에서 값을 꺼내고 바꾸기",
+      "created": "2026-12-17",
+      "data": "week12/data/seattle_weather.csv (NOAA 공개자료, vega-datasets 0.9.0 seattle-weather)",
+      "teaching_lecture": [
+        "CE100_W13a_Debug.pptx",
+        "CE100_W13b_RegExp.pptx"
+      ]
+    },
+    {
+      "path": "week14/EP_W14.ipynb",
+      "title": "코드 검토·미니 프로젝트",
+      "purpose": "받은 코드를 시험과 다른 계산으로 검증하고, 세 질문에 답하는 분석과 해석 작성",
+      "created": "2026-12-17",
+      "data": "week12/data/seattle_weather.csv (NOAA 공개자료, vega-datasets 0.9.0 seattle-weather)",
+      "teaching_lecture": [
+        "CE100_W14a_AICoding.pptx",
+        "CE100_W14b_MiniProject.pptx"
+      ]
     }
   ],
   "learning_design": {

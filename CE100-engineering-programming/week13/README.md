@@ -1,13 +1,11 @@
-# 프로그래밍 연습 (5) · 정규표현식 (1)
+# 디버깅과 테스트 · 정규표현식
 
-프로그래밍 연습의 배수 합·셀프 넘버·숫자 8·가까운 쌍 문제는 강의의 조건에 따라 빈 코드 셀에서 작성. 아래 노트북은 정규표현식 수업에서 사용
+**디버깅·정규표현식**
 
-**문자열 치환**
+오류 메시지와 반례로 버그를 찾고, 정규표현식으로 기록에서 값을 꺼내고 바꾸기
 
-반복문과 정규표현식의 치환 결과 비교
+[디버깅·정규표현식 열기·Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EP_W13.ipynb)
 
-[문자열 치환 열기·Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EngProg_RegExp.ipynb)
-
-처음에는 위에서 아래로 실행. 수업에서 다룬 절의 질문에 따라 값이나 조건 변경
+처음에는 위에서 아래로 실행. 각 절의 확인 질문에 따라 값이나 조건 변경. 오류가 나는 셀 일부는 일부러 넣은 예제
 
 [과목 안내](../) · [학기 운영안내](../../CURRENT_OFFERING.md)

@@ -51,7 +51,7 @@ python tools/course_master.py --source-root "기존 개편본의 학기 폴더" 
     │   ├── CE100_W01a_Intro1.pptx
     │   ├── index.html
     │   └── _master_manifest.json
-    └── 2.실습자료/
+    └── _검수기록/
 ```
 
 강의계획에는 주차·주제와 운영안내 링크 표시. 표지에는 수업 연도 생략(파일명의 연도는 학기 폴더 작업본에만). 평가일·첫 수업일·강의실은 학기 운영안내에서 확인
@@ -74,7 +74,7 @@ python tools/course_master.py --destination "C:\Users\seokh\OneDrive\02.수업\�
 
 PDF 변환을 요청한 뒤에는 위 명령에 `--export-pdf` 추가. `PDF_변경분만갱신.cmd`도 요청한 변환 작업에만 사용. 원본 해상도·수식 보존을 위해 PowerPoint 읽기 전용 출력, PPTX 재저장 없음. 현재 PPTX에서 생성된 PDF만 목록에 표시
 
-GitHub 실습 변경분을 로컬에 가져올 때는 `--sync-practice` 추가. 마지막으로 가져온 버전과 같은 로컬 파일만 갱신. 직접 수정한 로컬 실습 파일은 유지하고 경로 표시
+실습자료(노트북·Excel)는 GitHub steelpl/lecture에서만 관리. 강의자료에 `2.실습자료`를 두지 않음(2026-12-19). `--sync-practice`는 더 이상 쓰지 않음
 
 문제·요구사항은 완결된 문장, 풀이·해설은 자연스러운 단문. 과목별 실습 목적 유지
 

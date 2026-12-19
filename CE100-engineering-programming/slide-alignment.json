@@ -1289,7 +1289,7 @@
       "lecture": "CE100_W10b_Lib3_matplotlib.pptx"
     },
     {
-      "notebook": "week12/EP_W12b_pb.ipynb",
+      "notebook": "provenance/previous-materials/week12/EP_W12b_pb.ipynb",
       "source_pptx": "2026_S1_EngProg_Wk12b_ProgPrtc4.pptx",
       "source_pptx_sha256": "9c4efd3f5f34b83d671f0bc9f261d9f13191268ac2278e6ae2b093e7af7c0068",
       "slide_count": 9,
@@ -1401,10 +1401,11 @@
       "unchanged_original_code_cells": 11,
       "teaching_pptx": "CE100_W12b_ProgPrtc4.pptx",
       "teaching_slide_count": 11,
-      "lecture": "CE100_W12b_ProgPrtc4.pptx"
+      "lecture": "CE100_W12b_ProgPrtc4.pptx",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     },
     {
-      "notebook": "week13/EngProg_RegExp.ipynb",
+      "notebook": "provenance/previous-materials/week13/EngProg_RegExp.ipynb",
       "source_pptx": "2026_S1_EngProg_Wk13b_RegExp1.pptx",
       "source_pptx_sha256": "c97879b9cce4e2ee05651f25090de60917ca34c55856ae0475707f957dd82a14",
       "slide_count": 18,
@@ -1447,10 +1448,11 @@
       "unchanged_original_code_cells": 2,
       "teaching_pptx": "CE100_W13b_RegExp1.pptx",
       "teaching_slide_count": 20,
-      "lecture": "CE100_W13b_RegExp1.pptx"
+      "lecture": "CE100_W13b_RegExp1.pptx",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     },
     {
-      "notebook": "week14/EP_W14a.ipynb",
+      "notebook": "provenance/previous-materials/week14/EP_W14a.ipynb",
       "source_pptx": "2026_S1_EngProg_Wk14a_RegExp2.pptx",
       "source_pptx_sha256": "63506b4ae6c476e742dbca0fad1814dd7f38bb27640bc92080a0b1ab1cfc9d1f",
       "slide_count": 18,
@@ -1498,10 +1500,11 @@
       "unchanged_original_code_cells": 8,
       "teaching_pptx": "CE100_W14a_RegExp2.pptx",
       "teaching_slide_count": 20,
-      "lecture": "CE100_W14a_RegExp2.pptx"
+      "lecture": "CE100_W14a_RegExp2.pptx",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     },
     {
-      "notebook": "week14/EP_W14b.ipynb",
+      "notebook": "provenance/previous-materials/week14/EP_W14b.ipynb",
       "source_pptx": "2026_S1_EngProg_Wk14b_RegExp3.pptx",
       "source_pptx_sha256": "d57fa5cc092ddc175ad6dc0786412b2e2ec3d5b037d0d9bff13b446ebdacf026",
       "slide_count": 20,
@@ -1642,7 +1645,8 @@
       "unchanged_original_code_cells": 17,
       "teaching_pptx": "CE100_W14b_RegExp3.pptx",
       "teaching_slide_count": 21,
-      "lecture": "CE100_W14b_RegExp3.pptx"
+      "lecture": "CE100_W14b_RegExp3.pptx",
+      "status": "2026-12-17 재구성으로 학생 배포 제외"
     }
   ]
 }

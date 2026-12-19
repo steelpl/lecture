@@ -21,9 +21,9 @@
 | 09 | NumPy 배열 | 배열의 모양·인덱스·연산 결과 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week09/EP_W9b_numpy.ipynb) |
 | 10 | pandas 표 자료 | 행·열 선택, 요약값 계산, 표 저장 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week10/EP_W10a_panda.ipynb) |
 | 10 | 그래프 | 선·분포·집단 비교에 맞는 그래프 작성 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week10/EP_W10b_matplotlib.ipynb) |
-| 12 | 환경 자료 집계 | 강의의 대기질·강우·지하수 CSV에서 기간·지역 조건으로 자료 선택 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12b_pb.ipynb) |
-| 13 | 문자열 치환 | 반복문과 정규표현식의 치환 결과 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EngProg_RegExp.ipynb) |
-| 14 | 정규표현식 검색 | 패턴과 검색 옵션에 따른 일치 결과 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14a.ipynb) |
-| 14 | 그룹·치환 | 경계·그룹·치환으로 필요한 문자열 추출 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14b.ipynb) |
+| 11 | 명세와 시험·여러 파일 | 강수일 함수를 명세와 assert로 고치고, 연도별 파일 4개로 요약 표를 만들어 전체 합계와 대조 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week11/EP_W11.ipynb) |
+| 12 | 관측자료 점검·요약 | 시애틀 일자료의 기간·결측·범위·모순을 점검하고 월·연 요약, 최장 무강수 기간, 그래프 작성 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week12/EP_W12.ipynb) |
+| 13 | 디버깅·정규표현식 | 오류 메시지와 반례로 버그를 찾고, 정규표현식으로 기록에서 값을 꺼내고 바꾸기 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week13/EP_W13.ipynb) |
+| 14 | 코드 검토·미니 프로젝트 | 받은 코드를 시험과 다른 계산으로 검증하고, 세 질문에 답하는 분석과 해석 작성 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE100-engineering-programming/week14/EP_W14.ipynb) |
 
 데이터의 의미와 출처: [자료 출처](provenance/README.md)

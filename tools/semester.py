@@ -161,12 +161,12 @@ def sync_operations(local_root, root=ROOT):
         text = page.read_text(encoding='utf-8')
         for course in courses.values():
             text = text.replace('../../' + course['directory'] + '/COURSE_PLAN.md',
-                                '../../' + course['local_directory'] + '/2.실습자료/COURSE_PLAN.md')
+                                'https://github.com/steelpl/lecture/blob/main/' + course['directory'] + '/COURSE_PLAN.md')
         page.write_text(text, encoding='utf-8')
     current = (root / 'CURRENT_OFFERING.md').read_text(encoding='utf-8')
     for course in courses.values():
         current = current.replace('(' + course['directory'] + '/COURSE_PLAN.md)',
-                                  '(' + course['local_directory'] + '/2.실습자료/COURSE_PLAN.md)')
+                                  '(https://github.com/steelpl/lecture/blob/main/' + course['directory'] + '/COURSE_PLAN.md)')
         current = current.replace('(' + course['directory'] + '/CURRENT_OFFERING.md)',
                                   '(' + course['local_directory'] + '/CURRENT_OFFERING.md)')
     (local_root / '현재학기.md').write_text(current.replace('(offerings/', '(학기운영/'), encoding='utf-8')
