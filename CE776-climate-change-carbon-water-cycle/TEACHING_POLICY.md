@@ -4,7 +4,7 @@ CE776 is taught in English. Slides, notebooks, workbook labels, exercise questio
 
 - Research questions, carbon–water connections, observation processing, model and statistical assumptions, reproducibility, and interpretation are the course priorities.
 - Provide practice only when it serves a specific learning question. AI assistance is optional.
-- Keep practice links on one slide (2026-12-26, all courses and new decks). Do not run several slides that only link to the same notebook: use one slide per topic, list the notebook sections there if there are several, and link to the start of each section. Move any caution or check box and speaker notes from the merged slides to the slide that stays.
+- Keep all practice links of a deck on one slide (2026-12-26, all courses and new decks). Do not scatter links over the content slides: put one `Practice` slide before the `Summary` and list the notebook sections there, each linked to the start of its section. A deck with a single link can keep it where it is. Delete slides that held only a link, and move their caution or check boxes and speaker notes to the practice slide. Content slides should show the code and output they need, so they read without the notebook.
 - State exercise questions as complete sentences. Keep worked solutions concise, with equations, units and interpretation.
 - Preserve the original slide design, alignment, fonts, figures and example flow. Use clear diagrams and calculations; avoid dense text.
 - Write equations, in-text math symbols (variables, subscripts, unit exponents) and special symbols (→ ⇒ ≈ ≥ × ° ▲ ▼ ≫ etc.) as PowerPoint equation objects, not as formatted plain text.
