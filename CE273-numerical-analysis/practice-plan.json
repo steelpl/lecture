@@ -29,7 +29,7 @@
       "week": 2,
       "file": "week02/CE273_W02.ipynb",
       "title": "Python Basics",
-      "task": "Use variables, strings, lists and dictionaries.",
+      "task": "Run each section with the slide that shows the same section number (2a-1 to 2b-27).",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb"
@@ -51,7 +51,7 @@
       "week": 3,
       "file": "week03/CE273_W03.ipynb",
       "title": "Loops and Functions",
-      "task": "Run the code and compare the output with the Excel workbook of the same week.",
+      "task": "Run each section with the slide that shows the same section number (3a-1 to 3b-18). Compare 3b-13 and 3b-14 with the Excel workbook.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb"
