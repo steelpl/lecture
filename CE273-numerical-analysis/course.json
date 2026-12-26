@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
   "code": "CE273",
-  "name": "수치해석및실습",
+  "name": "Numerical Analysis and Practice",
   "semester": 1,
+  "language": "en",
   "weeks": [
     {
       "week": 1,
       "sessions": [
         {
           "id": "W01a",
-          "topic": "수치해석 소개 (1)",
+          "topic": "Introduction to Numerical Analysis (1)",
           "kind": "lesson"
         },
         {
           "id": "W01b",
-          "topic": "공학 모형·수치해석 소개 (2)",
+          "topic": "Engineering Models and Numerical Methods (2)",
           "kind": "lesson"
         }
       ]
@@ -24,12 +25,12 @@
       "sessions": [
         {
           "id": "W02a",
-          "topic": "프로그래밍 (1)",
+          "topic": "Programming (1)",
           "kind": "lesson"
         },
         {
           "id": "W02b",
-          "topic": "프로그래밍 (2)",
+          "topic": "Programming (2)",
           "kind": "lesson"
         }
       ]
@@ -39,12 +40,12 @@
       "sessions": [
         {
           "id": "W03a",
-          "topic": "프로그래밍 (3)",
+          "topic": "Programming (3)",
           "kind": "lesson"
         },
         {
           "id": "W03b",
-          "topic": "프로그래밍 (4)",
+          "topic": "Programming (4)",
           "kind": "lesson"
         }
       ]
@@ -54,12 +55,12 @@
       "sessions": [
         {
           "id": "W04a",
-          "topic": "반올림 오차 (1)",
+          "topic": "Round-off Errors (1)",
           "kind": "lesson"
         },
         {
           "id": "W04b",
-          "topic": "반올림 오차 (2)",
+          "topic": "Round-off Errors (2)",
           "kind": "lesson"
         }
       ]
@@ -69,12 +70,12 @@
       "sessions": [
         {
           "id": "W05a",
-          "topic": "절단오차 (1)",
+          "topic": "Truncation Errors (1)",
           "kind": "lesson"
         },
         {
           "id": "W05b",
-          "topic": "절단오차 (2)",
+          "topic": "Truncation Errors (2)",
           "kind": "lesson"
         }
       ]
@@ -84,12 +85,12 @@
       "sessions": [
         {
           "id": "W06a",
-          "topic": "수치미분 (1)",
+          "topic": "Numerical Differentiation (1)",
           "kind": "lesson"
         },
         {
           "id": "W06b",
-          "topic": "수치미분 (2)",
+          "topic": "Numerical Differentiation (2)",
           "kind": "lesson"
         }
       ]
@@ -99,12 +100,12 @@
       "sessions": [
         {
           "id": "W07a",
-          "topic": "전반부 복습",
+          "topic": "Review of Weeks 1–6",
           "kind": "lesson"
         },
         {
           "id": "W07b",
-          "topic": "중간평가",
+          "topic": "Midterm Exam",
           "kind": "assessment"
         }
       ]
@@ -114,12 +115,12 @@
       "sessions": [
         {
           "id": "W08a",
-          "topic": "수치적분 (1)",
+          "topic": "Numerical Integration (1)",
           "kind": "lesson"
         },
         {
           "id": "W08b",
-          "topic": "수치적분 (2)·중간평가 해설",
+          "topic": "Numerical Integration (2)",
           "kind": "lesson"
         }
       ]
@@ -129,12 +130,12 @@
       "sessions": [
         {
           "id": "W09a",
-          "topic": "선형 연립방정식 (1)",
+          "topic": "Linear Algebra (1)",
           "kind": "lesson"
         },
         {
           "id": "W09b",
-          "topic": "선형 연립방정식 (2)",
+          "topic": "Linear Algebra (2)",
           "kind": "lesson"
         }
       ]
@@ -144,12 +145,12 @@
       "sessions": [
         {
           "id": "W10a",
-          "topic": "선형 연립방정식 (3)",
+          "topic": "Linear Algebra (3)",
           "kind": "lesson"
         },
         {
           "id": "W10b",
-          "topic": "선형 연립방정식 (4)",
+          "topic": "Linear Algebra (4)",
           "kind": "lesson"
         }
       ]
@@ -159,12 +160,12 @@
       "sessions": [
         {
           "id": "W11a",
-          "topic": "방정식의 근 (1)",
+          "topic": "Roots of Equations (1)",
           "kind": "lesson"
         },
         {
           "id": "W11b",
-          "topic": "방정식의 근 (2)",
+          "topic": "Roots of Equations (2)",
           "kind": "lesson"
         }
       ]
@@ -174,12 +175,12 @@
       "sessions": [
         {
           "id": "W12a",
-          "topic": "방정식의 근 (3)",
+          "topic": "Roots of Equations (3)",
           "kind": "lesson"
         },
         {
           "id": "W12b",
-          "topic": "곡선 적합 (1)",
+          "topic": "Curve Fitting (1)",
           "kind": "lesson"
         }
       ]
@@ -189,12 +190,12 @@
       "sessions": [
         {
           "id": "W13a",
-          "topic": "곡선 적합 (2)",
+          "topic": "Curve Fitting (2)",
           "kind": "lesson"
         },
         {
           "id": "W13b",
-          "topic": "곡선 적합 (3)",
+          "topic": "Curve Fitting (3)",
           "kind": "lesson"
         }
       ]
@@ -204,12 +205,12 @@
       "sessions": [
         {
           "id": "W14a",
-          "topic": "상미분방정식 (1)",
+          "topic": "Ordinary Differential Equations (1)",
           "kind": "lesson"
         },
         {
           "id": "W14b",
-          "topic": "상미분방정식 (2)",
+          "topic": "Ordinary Differential Equations (2)",
           "kind": "lesson"
         }
       ]
@@ -219,12 +220,12 @@
       "sessions": [
         {
           "id": "W15a",
-          "topic": "종합 복습",
+          "topic": "Review of Weeks 8–14",
           "kind": "lesson"
         },
         {
           "id": "W15b",
-          "topic": "기말평가",
+          "topic": "Final Exam",
           "kind": "assessment"
         }
       ]
@@ -247,7 +248,7 @@
       "file": "CE273_W01b_Intro2.pptx",
       "week": 1,
       "part": "b",
-      "pages": 34,
+      "pages": 38,
       "calendar_slide": 2
     },
     {
@@ -255,7 +256,7 @@
       "file": "CE273_W02a_Programming1.pptx",
       "week": 2,
       "part": "a",
-      "pages": 32,
+      "pages": 35,
       "calendar_slide": 2
     },
     {
@@ -263,7 +264,7 @@
       "file": "CE273_W02b_Programming2.pptx",
       "week": 2,
       "part": "b",
-      "pages": 33,
+      "pages": 34,
       "calendar_slide": 2
     },
     {
@@ -271,7 +272,7 @@
       "file": "CE273_W03a_Programming3.pptx",
       "week": 3,
       "part": "a",
-      "pages": 33,
+      "pages": 34,
       "calendar_slide": 2
     },
     {
@@ -279,7 +280,7 @@
       "file": "CE273_W03b_Programming4.pptx",
       "week": 3,
       "part": "b",
-      "pages": 32,
+      "pages": 36,
       "calendar_slide": 2
     },
     {
@@ -287,7 +288,7 @@
       "file": "CE273_W04a_Roundoff1.pptx",
       "week": 4,
       "part": "a",
-      "pages": 20,
+      "pages": 22,
       "calendar_slide": 2
     },
     {
@@ -295,7 +296,7 @@
       "file": "CE273_W04b_Roundoff2.pptx",
       "week": 4,
       "part": "b",
-      "pages": 34,
+      "pages": 37,
       "calendar_slide": 2
     },
     {
@@ -311,7 +312,7 @@
       "file": "CE273_W05b_Truncation2.pptx",
       "week": 5,
       "part": "b",
-      "pages": 17,
+      "pages": 14,
       "calendar_slide": 2
     },
     {
@@ -319,7 +320,7 @@
       "file": "CE273_W06a_Differentiation1.pptx",
       "week": 6,
       "part": "a",
-      "pages": 25,
+      "pages": 27,
       "calendar_slide": 2
     },
     {
@@ -327,7 +328,7 @@
       "file": "CE273_W06b_Differentiation2.pptx",
       "week": 6,
       "part": "b",
-      "pages": 25,
+      "pages": 27,
       "calendar_slide": 2
     },
     {
@@ -335,7 +336,7 @@
       "file": "CE273_W07a_Review.pptx",
       "week": 7,
       "part": "a",
-      "pages": 16,
+      "pages": 18,
       "calendar_slide": 2
     },
     {
@@ -343,7 +344,7 @@
       "file": "CE273_W08a_Integration1.pptx",
       "week": 8,
       "part": "a",
-      "pages": 47,
+      "pages": 50,
       "calendar_slide": 2
     },
     {
@@ -351,7 +352,7 @@
       "file": "CE273_W08b_Integration2.pptx",
       "week": 8,
       "part": "b",
-      "pages": 14,
+      "pages": 18,
       "calendar_slide": 2
     },
     {
@@ -359,7 +360,7 @@
       "file": "CE273_W09a_LinearAlgebra1.pptx",
       "week": 9,
       "part": "a",
-      "pages": 32,
+      "pages": 35,
       "calendar_slide": 2
     },
     {
@@ -367,7 +368,7 @@
       "file": "CE273_W09b_LinearAlgebra2.pptx",
       "week": 9,
       "part": "b",
-      "pages": 25,
+      "pages": 29,
       "calendar_slide": 2
     },
     {
@@ -375,7 +376,7 @@
       "file": "CE273_W10a_LinearAlgebra3.pptx",
       "week": 10,
       "part": "a",
-      "pages": 38,
+      "pages": 41,
       "calendar_slide": 2
     },
     {
@@ -383,7 +384,7 @@
       "file": "CE273_W10b_LinearAlgebra4.pptx",
       "week": 10,
       "part": "b",
-      "pages": 32,
+      "pages": 36,
       "calendar_slide": 2
     },
     {
@@ -391,7 +392,7 @@
       "file": "CE273_W11a_Root1.pptx",
       "week": 11,
       "part": "a",
-      "pages": 32,
+      "pages": 36,
       "calendar_slide": 2
     },
     {
@@ -399,7 +400,7 @@
       "file": "CE273_W11b_Root2.pptx",
       "week": 11,
       "part": "b",
-      "pages": 31,
+      "pages": 37,
       "calendar_slide": 2
     },
     {
@@ -407,7 +408,7 @@
       "file": "CE273_W12a_Root3.pptx",
       "week": 12,
       "part": "a",
-      "pages": 22,
+      "pages": 24,
       "calendar_slide": 2
     },
     {
@@ -415,7 +416,7 @@
       "file": "CE273_W12b_CurveFit1.pptx",
       "week": 12,
       "part": "b",
-      "pages": 45,
+      "pages": 49,
       "calendar_slide": 2
     },
     {
@@ -423,7 +424,7 @@
       "file": "CE273_W13a_CurveFit2.pptx",
       "week": 13,
       "part": "a",
-      "pages": 43,
+      "pages": 48,
       "calendar_slide": 2
     },
     {
@@ -431,7 +432,7 @@
       "file": "CE273_W13b_CurveFit3.pptx",
       "week": 13,
       "part": "b",
-      "pages": 33,
+      "pages": 37,
       "calendar_slide": 2
     },
     {
@@ -439,7 +440,7 @@
       "file": "CE273_W14a_ODE1.pptx",
       "week": 14,
       "part": "a",
-      "pages": 32,
+      "pages": 35,
       "calendar_slide": 2
     },
     {
@@ -447,7 +448,7 @@
       "file": "CE273_W14b_ODE2.pptx",
       "week": 14,
       "part": "b",
-      "pages": 26,
+      "pages": 31,
       "calendar_slide": 2
     },
     {
@@ -455,7 +456,7 @@
       "file": "CE273_W15a_Review.pptx",
       "week": 15,
       "part": "a",
-      "pages": 15,
+      "pages": 17,
       "calendar_slide": 2
     }
   ]

@@ -10,7 +10,7 @@
 
 휴일·불가피한 일정은 **온라인 영상강의로 대체**. 모든 과목에 같은 원칙 적용. 문서·슬라이드·노트북 설명은 짧고 자연스러운 한국어로 작성. 연습문제는 완결된 문장, 풀이는 단문 사용. 실습 목적·형식은 과목별 학습 목표에 맞춰 구성. [공통 수업 운영·작성 방침](TEACHING_POLICY.md) 참고
 
-CE776 is taught in English; its course materials and pages use English.
+CE273 and CE776 are taught in English; their course materials and pages use English.
 
 ## 학기와 무관한 공통본
 

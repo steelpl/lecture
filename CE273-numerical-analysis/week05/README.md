@@ -1,11 +1,14 @@
-# 절단오차 (1) · 절단오차 (2)
+# Truncation Errors (1) · Truncation Errors (2)
 
-**Taylor 전개**
+**Taylor Series**
 
-기하급수·지수함수·사인함수를 항 수별로 근사하고 오차·수렴 비교
+Approximate three functions with an increasing number of terms.
 
-[Taylor 전개 열기·Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb)
+- [Excel workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week05/CE273_W05.xlsx) – sheets: `Function1`, `Function2`, `Function3`
+- [Python notebook in Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb) – the same calculation with the same results
 
-처음에는 위에서 아래로 실행. 수업에서 다룬 절의 질문에 따라 값이나 조건 변경
+Enter the formulas in Excel first. Then run the notebook from top to bottom and compare the output with your cells.
 
-[과목 안내](../) · [학기 운영안내](../../CURRENT_OFFERING.md)
+Question: How does the distance from the expansion point change the error?
+
+[Course page](../) · [Course schedule](../../CURRENT_OFFERING.md)

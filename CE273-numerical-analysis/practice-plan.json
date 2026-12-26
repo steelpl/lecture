@@ -1,325 +1,307 @@
 {
   "course": "CE273",
-  "purpose": "수식에서 반복 계산으로 이어지는 과정을 확인. 알고리즘의 갱신식·중간값·오차를 읽고 계산 조건에 따른 차이 해석",
-  "selection": "학習목표에 필요한 경우만 실습. 강의와 손계산으로 충분한 주차는 별도 파일 없음",
+  "purpose": "Understand each numerical method by calculating it in Excel, then read and run one Python code that gives the same results.",
+  "selection": "One Excel workbook and one Python notebook per week with the same problem, inputs and results. No files for review and exam weeks. Week 2 is Python only.",
   "activities": [
+    {
+      "week": 1,
+      "file": "week01/CE273_W01.xlsx",
+      "title": "Falling Parachutist",
+      "task": "Calculate the velocity with the analytical solution and with a numerical solution.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week01/CE273_W01.xlsx",
+      "sheets": [
+        "Parachutist_analytical",
+        "Parachutist_numerical"
+      ]
+    },
+    {
+      "week": 1,
+      "file": "week01/CE273_W01.ipynb",
+      "title": "Falling Parachutist",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
+      "format": "Colab",
+      "optional": false,
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week01/CE273_W01.ipynb"
+    },
     {
       "week": 2,
       "file": "week02/CE273_W02.ipynb",
-      "title": "Python 계산·자료형",
-      "task": "x=0.5에서 1+x+x²/2 계산. x=1.0으로 변경하고 출력 비교",
+      "title": "Python Basics",
+      "task": "Use variables, strings, lists and dictionaries.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb"
     },
     {
       "week": 3,
+      "file": "week03/CE273_W03.xlsx",
+      "title": "Loops and Functions",
+      "task": "Repeat an update rule and find the greatest common divisor.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week03/CE273_W03.xlsx",
+      "sheets": [
+        "Iteration and update",
+        "GCD"
+      ]
+    },
+    {
+      "week": 3,
       "file": "week03/CE273_W03.ipynb",
-      "title": "제어문·함수·배열",
-      "task": "반복문과 함수로 같은 계산 수행. 반복 중 갱신되는 값 확인",
+      "title": "Loops and Functions",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb"
     },
     {
       "week": 4,
+      "file": "week04/CE273_W04.xlsx",
+      "title": "Round-off Errors",
+      "task": "Add series terms until the error falls below the tolerance, and see how computers round numbers.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week04/CE273_W04.xlsx",
+      "sheets": [
+        "Ex1",
+        "Ex1-expand",
+        "Hypothetical FP Nr",
+        "Machine epsilon",
+        "Subtractive cancellation"
+      ]
+    },
+    {
+      "week": 4,
       "file": "week04/CE273_W04.ipynb",
-      "title": "오차·급수·정밀도",
-      "task": "e^0.5의 부분합과 근사 상대오차를 비교하여 종료 시점 확인",
+      "title": "Round-off Errors",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week04/CE273_W04.ipynb"
     },
     {
       "week": 5,
+      "file": "week05/CE273_W05.xlsx",
+      "title": "Taylor Series",
+      "task": "Approximate three functions with an increasing number of terms.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week05/CE273_W05.xlsx",
+      "sheets": [
+        "Function1",
+        "Function2",
+        "Function3"
+      ]
+    },
+    {
+      "week": 5,
       "file": "week05/CE273_W05.ipynb",
-      "title": "Taylor 전개",
-      "task": "기하급수·지수함수·사인함수를 항 수별로 근사하고 오차·수렴 비교",
+      "title": "Taylor Series",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb"
     },
     {
       "week": 6,
+      "file": "week06/CE273_W06.xlsx",
+      "title": "Numerical Differentiation",
+      "task": "Compare forward, backward, centered and high-accuracy differences.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week06/CE273_W06.xlsx",
+      "sheets": [
+        "Finite difference",
+        "Sine",
+        "Polynomial"
+      ]
+    },
+    {
+      "week": 6,
       "file": "week06/CE273_W06.ipynb",
-      "title": "수치미분",
-      "task": "전진·후진·중앙차분과 간격에 따른 오차 비교",
+      "title": "Numerical Differentiation",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week06/CE273_W06.ipynb"
     },
     {
       "week": 8,
+      "file": "week08/CE273_W08.xlsx",
+      "title": "Numerical Integration",
+      "task": "Apply the trapezoidal rule and Simpson's rules to the same polynomial, then calculate the distance fallen.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week08/CE273_W08.xlsx",
+      "sheets": [
+        "Trapezoidal",
+        "Simpson",
+        "Weights",
+        "Parachutist",
+        "Falling distance"
+      ]
+    },
+    {
+      "week": 8,
       "file": "week08/CE273_W08.ipynb",
-      "title": "수치적분",
-      "task": "같은 다항식에 사다리꼴·Simpson 공식을 적용. 분할 수에 따른 오차 비교",
+      "title": "Numerical Integration",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week08/CE273_W08.ipynb"
     },
     {
       "week": 9,
+      "file": "week09/CE273_W09.xlsx",
+      "title": "Vectors, Matrices and Linear Systems",
+      "task": "Write mass balances as a matrix equation and solve them. Calculate vector and matrix products, eigenvalues and eigenvectors.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week09/CE273_W09.xlsx",
+      "sheets": [
+        "Reactors",
+        "Vectors",
+        "Matrices",
+        "Eigenvalues"
+      ]
+    },
+    {
+      "week": 9,
       "file": "week09/CE273_W09.ipynb",
-      "title": "행렬·선형계",
-      "task": "반응조의 질량보존식을 행렬로 풀고 잔차 확인",
+      "title": "Vectors, Matrices and Linear Systems",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week09/CE273_W09.ipynb"
     },
     {
       "week": 10,
+      "file": "week10/CE273_W10.xlsx",
+      "title": "Gauss Elimination and Matrix Decomposition",
+      "task": "Eliminate the unknowns step by step, then split the matrix into triangular matrices.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week10/CE273_W10.xlsx",
+      "sheets": [
+        "Unique solution",
+        "Gauss elimination",
+        "Elementary matrices",
+        "LU decomposition",
+        "Cholesky"
+      ]
+    },
+    {
+      "week": 10,
       "file": "week10/CE273_W10.ipynb",
-      "title": "선형계·분해",
-      "task": "유일해·자유변수와 피벗, LU·Cholesky의 조건 확인",
+      "title": "Gauss Elimination and Matrix Decomposition",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week10/CE273_W10.ipynb"
     },
     {
       "week": 11,
+      "file": "week11/CE273_W11.xlsx",
+      "title": "Bracketing and Open Methods",
+      "task": "Find the drag coefficient of a parachutist and the root of exp(−x) − x.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week11/CE273_W11.xlsx",
+      "sheets": [
+        "Bisection",
+        "False position",
+        "Fixed-point iteration",
+        "Newton-Raphson",
+        "Secant",
+        "Modified secant"
+      ]
+    },
+    {
+      "week": 11,
       "file": "week11/CE273_W11.ipynb",
-      "title": "방정식의 근",
-      "task": "낙하산 항력계수의 이분법 반복표 작성. Newton·할선법의 갱신 비교",
+      "title": "Bracketing and Open Methods",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week11/CE273_W11.ipynb"
     },
     {
       "week": 12,
+      "file": "week12/CE273_W12.xlsx",
+      "title": "Root Methods Compared and Linear Regression",
+      "task": "Compare the root methods on one function, then fit a straight line and a power model to wind-tunnel data.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week12/CE273_W12.xlsx",
+      "sheets": [
+        "Root methods",
+        "Modified false position",
+        "Linear regression",
+        "Power model"
+      ]
+    },
+    {
+      "week": 12,
       "file": "week12/CE273_W12.ipynb",
-      "title": "가위치법·회귀",
-      "task": "x^10−1의 구간 갱신과 정체 확인. 8쌍 자료의 최소제곱 직선 계산",
+      "title": "Root Methods Compared and Linear Regression",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb"
     },
     {
       "week": 13,
+      "file": "week13/CE273_W13.xlsx",
+      "title": "Polynomial Regression and Interpolation",
+      "task": "Solve the normal equations, then estimate values between data points.",
+      "format": "Excel",
+      "optional": false,
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week13/CE273_W13.xlsx",
+      "sheets": [
+        "Polynomial regression",
+        "Normal equations",
+        "Newton interpolation",
+        "Lagrange interpolation",
+        "Linear spline"
+      ]
+    },
+    {
+      "week": 13,
       "file": "week13/CE273_W13.ipynb",
-      "title": "회귀·보간",
-      "task": "다항 회귀와 Newton·Lagrange·스플라인 보간의 차이 확인",
+      "title": "Polynomial Regression and Interpolation",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
       "format": "Colab",
       "optional": false,
       "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb"
     },
     {
       "week": 14,
-      "file": "week14/CE273_W14.ipynb",
-      "title": "상미분방정식",
-      "task": "같은 초기값 문제에 Euler·RK2·RK4 적용. 간격과 오차 비교",
-      "format": "Colab",
+      "file": "week14/CE273_W14.xlsx",
+      "title": "Ordinary Differential Equations",
+      "task": "Solve the same initial value problem with Euler's method, second-order methods and RK4. The Heun and Ralston sheets are blank for you to fill in.",
+      "format": "Excel",
       "optional": false,
-      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.ipynb"
-    },
-    {
-      "week": 4,
-      "file": "week04/CE273_W04.xlsx",
-      "title": "급수 반복표",
-      "task": "노트북과 같은 e^0.5의 부분합과 종료 기준을 셀 수식으로 확인",
-      "format": "Excel",
-      "optional": true,
-      "url": "week04/CE273_W04.xlsx"
-    },
-    {
-      "week": 8,
-      "file": "week08/CE273_W08.xlsx",
-      "title": "적분 가중치",
-      "task": "노트북과 같은 다항식의 분할점·가중치·근삿값 확인",
-      "format": "Excel",
-      "optional": true,
-      "url": "week08/CE273_W08.xlsx"
-    },
-    {
-      "week": 11,
-      "file": "week11/CE273_W11.xlsx",
-      "title": "이분법 반복표",
-      "task": "노트북과 같은 항력계수 문제에서 구간 폭이 줄어드는 과정 확인",
-      "format": "Excel",
-      "optional": true,
-      "url": "week11/CE273_W11.xlsx"
+      "url": "https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week14/CE273_W14.xlsx",
+      "sheets": [
+        "Euler’s Method",
+        "Euler",
+        "Midpoint",
+        "Heun",
+        "Ralston",
+        "Comparison",
+        "RK4"
+      ]
     },
     {
       "week": 14,
-      "file": "week14/CE273_W14.xlsx",
-      "title": "Euler·RK4 계산표",
-      "task": "노트북과 같은 초기값 문제의 h=0.5와 0.25 결과 비교",
-      "format": "Excel",
-      "optional": true,
-      "url": "week14/CE273_W14.xlsx"
+      "file": "week14/CE273_W14.ipynb",
+      "title": "Ordinary Differential Equations",
+      "task": "Run the code and compare the output with the Excel workbook of the same week.",
+      "format": "Colab",
+      "optional": false,
+      "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.ipynb"
     }
-  ],
-  "lecture_bindings": {
-    "CE273_W01a_Intro1.pptx": [],
-    "CE273_W01b_Intro2.pptx": [],
-    "CE273_W02a_Programming1.pptx": [
-      {
-        "text": "수식 계산 연습",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb#scrollTo=arithmetic"
-      }
-    ],
-    "CE273_W02b_Programming2.pptx": [
-      {
-        "text": "리스트 변경 연습",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb#scrollTo=append-extend"
-      },
-      {
-        "text": "딕셔너리 조회 연습",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb#scrollTo=dictionary"
-      }
-    ],
-    "CE273_W03a_Programming3.pptx": [
-      {
-        "text": "조건문 연습",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb#scrollTo=conditions"
-      },
-      {
-        "text": "반복문 연습",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb#scrollTo=loops"
-      }
-    ],
-    "CE273_W03b_Programming4.pptx": [
-      {
-        "text": "함수의 입력·출력",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb#scrollTo=functions"
-      }
-    ],
-    "CE273_W04a_Roundoff1.pptx": [
-      {
-        "text": "급수의 부분합 (Colab)",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week04/CE273_W04.ipynb#scrollTo=exp-series"
-      },
-      {
-        "text": "급수 반복표 (Excel·선택)",
-        "url": "https://github.com/steelpl/lecture/blob/main/CE273-numerical-analysis/week04/CE273_W04.xlsx"
-      }
-    ],
-    "CE273_W04b_Roundoff2.pptx": [
-      {
-        "text": "기계 엡실론 확인",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week04/CE273_W04.ipynb#scrollTo=epsilon"
-      }
-    ],
-    "CE273_W05a_Truncation1.pptx": [],
-    "CE273_W05b_Truncation2.pptx": [
-      {
-        "text": "기하급수의 수렴",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb#scrollTo=convergence"
-      },
-      {
-        "text": "지수함수의 Taylor 근사",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb#scrollTo=taylor"
-      },
-      {
-        "text": "사인함수의 급수 근사",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb#scrollTo=sin-series"
-      }
-    ],
-    "CE273_W06a_Differentiation1.pptx": [
-      {
-        "text": "차분과 간격 비교",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week06/CE273_W06.ipynb#scrollTo=difference"
-      }
-    ],
-    "CE273_W06b_Differentiation2.pptx": [],
-    "CE273_W07a_Review.pptx": [],
-    "CE273_W08a_Integration1.pptx": [],
-    "CE273_W08b_Integration2.pptx": [
-      {
-        "text": "적분 방법과 오차 비교",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week08/CE273_W08.ipynb#scrollTo=quadrature"
-      },
-      {
-        "text": "적분 가중치 (Excel·선택)",
-        "url": "https://github.com/steelpl/lecture/blob/main/CE273-numerical-analysis/week08/CE273_W08.xlsx"
-      },
-      {
-        "text": "낙하 거리 계산",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week08/CE273_W08.ipynb#scrollTo=distance"
-      }
-    ],
-    "CE273_W09a_LinearAlgebra1.pptx": [
-      {
-        "text": "반응조의 질량보존",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week09/CE273_W09.ipynb#scrollTo=reactors"
-      }
-    ],
-    "CE273_W09b_LinearAlgebra2.pptx": [],
-    "CE273_W10a_LinearAlgebra3.pptx": [
-      {
-        "text": "자유변수와 해",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week10/CE273_W10.ipynb#scrollTo=free-variable"
-      }
-    ],
-    "CE273_W10b_LinearAlgebra4.pptx": [
-      {
-        "text": "Cholesky 분해의 조건",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week10/CE273_W10.ipynb#scrollTo=cholesky"
-      }
-    ],
-    "CE273_W11a_Root1.pptx": [
-      {
-        "text": "이분법 반복 (Colab)",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week11/CE273_W11.ipynb#scrollTo=bisection"
-      },
-      {
-        "text": "이분법 반복표 (Excel·선택)",
-        "url": "https://github.com/steelpl/lecture/blob/main/CE273-numerical-analysis/week11/CE273_W11.xlsx"
-      }
-    ],
-    "CE273_W11b_Root2.pptx": [
-      {
-        "text": "Newton 방법의 갱신",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week11/CE273_W11.ipynb#scrollTo=newton"
-      }
-    ],
-    "CE273_W12a_Root3.pptx": [
-      {
-        "text": "가위치법의 구간 갱신",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb#scrollTo=false-position"
-      }
-    ],
-    "CE273_W12b_CurveFit1.pptx": [
-      {
-        "text": "최소제곱 직선",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb#scrollTo=regression"
-      }
-    ],
-    "CE273_W13a_CurveFit2.pptx": [
-      {
-        "text": "2차 다항 회귀",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb#scrollTo=polynomial-fit"
-      },
-      {
-        "text": "Newton·Lagrange 보간",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb#scrollTo=interpolation"
-      }
-    ],
-    "CE273_W13b_CurveFit3.pptx": [
-      {
-        "text": "선형 스플라인",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb#scrollTo=spline"
-      }
-    ],
-    "CE273_W14a_ODE1.pptx": [
-      {
-        "text": "초기값 문제의 계산 (Colab)",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.ipynb#scrollTo=ode"
-      },
-      {
-        "text": "Euler·RK4 계산표 (Excel·선택)",
-        "url": "https://github.com/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.xlsx"
-      }
-    ],
-    "CE273_W14b_ODE2.pptx": [
-      {
-        "text": "ODE 방법 비교 (Colab)",
-        "url": "https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.ipynb#scrollTo=step-comparison"
-      },
-      {
-        "text": "Euler·RK4 (Excel·선택)",
-        "url": "https://github.com/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.xlsx"
-      }
-    ],
-    "CE273_W15a_Review.pptx": []
-  }
+  ]
 }

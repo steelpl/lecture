@@ -1,25 +1,25 @@
-# 수치해석및실습 · 공통 학습 계획
+# CE273 · Common Course Plan
 
-주차·차시·학습 주제는 공통본. 날짜·수업 방식·평가일은 [학기 운영안내](../CURRENT_OFFERING.md)에서 확인
+Topics by week. Dates, class format and exam days are in the [course schedule](../CURRENT_OFFERING.md).
 
-| 주 | 1차시 | 2차시 |
+| Week | Session 1 | Session 2 |
 | --- | --- | --- |
-| 01 | 수치해석 소개 (1) | 공학 모형·수치해석 소개 (2) |
-| 02 | 프로그래밍 (1) | 프로그래밍 (2) |
-| 03 | 프로그래밍 (3) | 프로그래밍 (4) |
-| 04 | 반올림 오차 (1) | 반올림 오차 (2) |
-| 05 | 절단오차 (1) | 절단오차 (2) |
-| 06 | 수치미분 (1) | 수치미분 (2) |
-| 07 | 전반부 복습 | 중간평가 |
-| 08 | 수치적분 (1) | 수치적분 (2)·중간평가 해설 |
-| 09 | 선형 연립방정식 (1) | 선형 연립방정식 (2) |
-| 10 | 선형 연립방정식 (3) | 선형 연립방정식 (4) |
-| 11 | 방정식의 근 (1) | 방정식의 근 (2) |
-| 12 | 방정식의 근 (3) | 곡선 적합 (1) |
-| 13 | 곡선 적합 (2) | 곡선 적합 (3) |
-| 14 | 상미분방정식 (1) | 상미분방정식 (2) |
-| 15 | 종합 복습 | 기말평가 |
+| 01 | Introduction to Numerical Analysis (1) | Engineering Models and Numerical Methods (2) |
+| 02 | Programming (1) | Programming (2) |
+| 03 | Programming (3) | Programming (4) |
+| 04 | Round-off Errors (1) | Round-off Errors (2) |
+| 05 | Truncation Errors (1) | Truncation Errors (2) |
+| 06 | Numerical Differentiation (1) | Numerical Differentiation (2) |
+| 07 | Review of Weeks 1–6 | Midterm Exam |
+| 08 | Numerical Integration (1) | Numerical Integration (2) |
+| 09 | Linear Algebra (1) | Linear Algebra (2) |
+| 10 | Linear Algebra (3) | Linear Algebra (4) |
+| 11 | Roots of Equations (1) | Roots of Equations (2) |
+| 12 | Roots of Equations (3) | Curve Fitting (1) |
+| 13 | Curve Fitting (2) | Curve Fitting (3) |
+| 14 | Ordinary Differential Equations (1) | Ordinary Differential Equations (2) |
+| 15 | Review of Weeks 8–14 | Final Exam |
 
-휴일·불가피한 일정: 해당 차시 온라인 영상강의 대체. 주차·주제 유지
+If a class cannot meet in person because of a holiday or another unavoidable reason, it is replaced by an online video lecture. The weekly topics do not change.
 
-[학습 가이드](LEARNING_GUIDE.md) · [주차별 실습](README.md) · [출처 이력](provenance/README.md)
+[How to study](LEARNING_GUIDE.md) · [Weekly practice](README.md) · [Source history](provenance/README.md)

@@ -4,7 +4,7 @@
 
 - [CE100 · 공학프로그래밍입문](CE100.md)
 - [CE202 · 공학통계학](CE202.md)
-- [CE273 · 수치해석및실습](CE273.md)
+- [CE273 · Numerical Analysis and Practice](CE273.md)
 
 입력: [semester.json](semester.json). 생성 명령: `python tools/semester.py --config offerings/2027-1/semester.json`
 
