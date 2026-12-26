@@ -1,4 +1,5 @@
-# 전반부 복습 · 중간평가
+# Review of Weeks 1–6 · Midterm Exam
 
-별도 실습 파일 없음. 강의의 예제·연습문제로 개념과 계산 확인
-[과목 안내](../) · [학기 운영안내](../../CURRENT_OFFERING.md)
+No practice files. Use the examples and exercises in the lecture for review.
+
+[Course page](../) · [Course schedule](../../CURRENT_OFFERING.md)

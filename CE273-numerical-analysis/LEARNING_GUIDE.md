@@ -1,7 +1,13 @@
-# 학습 방법
+# How to Study
 
-수식의 첫 계산을 손으로 확인한 뒤 반복 실행. 초기값·간격·종료 기준을 한 가지씩 변경. 중간 계산과 오차를 함께 보며 방법의 차이 해석
+1. Calculate the first step by hand.
+2. Enter the formulas in Excel and copy them down. Check the first values against your hand calculation.
+3. Run the Python notebook. The output should match your Excel cells.
+4. Find the line of code that does the same work as each Excel formula.
+5. Change one input at a time (initial value, step size, tolerance) in both and explain the change in the error.
 
-모든 실습을 한 번에 끝내는 방식이 아니라, 강의에서 해당 내용을 배울 때 필요한 절 사용. 질문의 답은 계산과 결과를 근거로 간결하게 작성
+Each workbook shows the finished calculation. To practice, clear the calculated cells, keep the inputs, and enter the formulas again.
 
-[실습 목록](README.md) · [학기 운영안내](../CURRENT_OFFERING.md)
+Use the sheets and sections that belong to the lecture of the day. You do not need to finish the whole workbook at once.
+
+[Weekly practice](README.md) · [Course schedule](../CURRENT_OFFERING.md)

@@ -1,6 +1,6 @@
 {
   "code": "CE273",
-  "name": "수치해석및실습",
+  "name": "Numerical Analysis and Practice",
   "term": "2027-1",
   "weeks": [
     {
@@ -8,7 +8,7 @@
       "sessions": [
         {
           "id": "W01a",
-          "topic": "수치해석 소개 (1)",
+          "topic": "Introduction to Numerical Analysis (1)",
           "kind": "lesson",
           "date": "2027-03-02",
           "weekday": "화",
@@ -18,7 +18,7 @@
         },
         {
           "id": "W01b",
-          "topic": "공학 모형·수치해석 소개 (2)",
+          "topic": "Engineering Models and Numerical Methods (2)",
           "kind": "lesson",
           "date": "2027-03-04",
           "weekday": "목",
@@ -33,7 +33,7 @@
       "sessions": [
         {
           "id": "W02a",
-          "topic": "프로그래밍 (1)",
+          "topic": "Programming (1)",
           "kind": "lesson",
           "date": "2027-03-09",
           "weekday": "화",
@@ -43,7 +43,7 @@
         },
         {
           "id": "W02b",
-          "topic": "프로그래밍 (2)",
+          "topic": "Programming (2)",
           "kind": "lesson",
           "date": "2027-03-11",
           "weekday": "목",
@@ -58,7 +58,7 @@
       "sessions": [
         {
           "id": "W03a",
-          "topic": "프로그래밍 (3)",
+          "topic": "Programming (3)",
           "kind": "lesson",
           "date": "2027-03-16",
           "weekday": "화",
@@ -68,7 +68,7 @@
         },
         {
           "id": "W03b",
-          "topic": "프로그래밍 (4)",
+          "topic": "Programming (4)",
           "kind": "lesson",
           "date": "2027-03-18",
           "weekday": "목",
@@ -83,7 +83,7 @@
       "sessions": [
         {
           "id": "W04a",
-          "topic": "반올림 오차 (1)",
+          "topic": "Round-off Errors (1)",
           "kind": "lesson",
           "date": "2027-03-23",
           "weekday": "화",
@@ -93,7 +93,7 @@
         },
         {
           "id": "W04b",
-          "topic": "반올림 오차 (2)",
+          "topic": "Round-off Errors (2)",
           "kind": "lesson",
           "date": "2027-03-25",
           "weekday": "목",
@@ -108,7 +108,7 @@
       "sessions": [
         {
           "id": "W05a",
-          "topic": "절단오차 (1)",
+          "topic": "Truncation Errors (1)",
           "kind": "lesson",
           "date": "2027-03-30",
           "weekday": "화",
@@ -118,7 +118,7 @@
         },
         {
           "id": "W05b",
-          "topic": "절단오차 (2)",
+          "topic": "Truncation Errors (2)",
           "kind": "lesson",
           "date": "2027-04-01",
           "weekday": "목",
@@ -133,7 +133,7 @@
       "sessions": [
         {
           "id": "W06a",
-          "topic": "수치미분 (1)",
+          "topic": "Numerical Differentiation (1)",
           "kind": "lesson",
           "date": "2027-04-06",
           "weekday": "화",
@@ -143,7 +143,7 @@
         },
         {
           "id": "W06b",
-          "topic": "수치미분 (2)",
+          "topic": "Numerical Differentiation (2)",
           "kind": "lesson",
           "date": "2027-04-08",
           "weekday": "목",
@@ -158,7 +158,7 @@
       "sessions": [
         {
           "id": "W07a",
-          "topic": "전반부 복습",
+          "topic": "Review of Weeks 1–6",
           "kind": "lesson",
           "date": "2027-04-13",
           "weekday": "화",
@@ -168,7 +168,7 @@
         },
         {
           "id": "W07b",
-          "topic": "중간평가",
+          "topic": "Midterm Exam",
           "kind": "assessment",
           "date": "2027-04-15",
           "weekday": "목",
@@ -183,7 +183,7 @@
       "sessions": [
         {
           "id": "W08a",
-          "topic": "수치적분 (1)",
+          "topic": "Numerical Integration (1)",
           "kind": "lesson",
           "date": "2027-04-20",
           "weekday": "화",
@@ -193,7 +193,7 @@
         },
         {
           "id": "W08b",
-          "topic": "수치적분 (2)·중간평가 해설",
+          "topic": "Numerical Integration (2)",
           "kind": "lesson",
           "date": "2027-04-22",
           "weekday": "목",
@@ -208,7 +208,7 @@
       "sessions": [
         {
           "id": "W09a",
-          "topic": "선형 연립방정식 (1)",
+          "topic": "Linear Algebra (1)",
           "kind": "lesson",
           "date": "2027-04-27",
           "weekday": "화",
@@ -218,7 +218,7 @@
         },
         {
           "id": "W09b",
-          "topic": "선형 연립방정식 (2)",
+          "topic": "Linear Algebra (2)",
           "kind": "lesson",
           "date": "2027-04-29",
           "weekday": "목",
@@ -233,7 +233,7 @@
       "sessions": [
         {
           "id": "W10a",
-          "topic": "선형 연립방정식 (3)",
+          "topic": "Linear Algebra (3)",
           "kind": "lesson",
           "date": "2027-05-04",
           "weekday": "화",
@@ -243,7 +243,7 @@
         },
         {
           "id": "W10b",
-          "topic": "선형 연립방정식 (4)",
+          "topic": "Linear Algebra (4)",
           "kind": "lesson",
           "date": "2027-05-06",
           "weekday": "목",
@@ -258,7 +258,7 @@
       "sessions": [
         {
           "id": "W11a",
-          "topic": "방정식의 근 (1)",
+          "topic": "Roots of Equations (1)",
           "kind": "lesson",
           "date": "2027-05-11",
           "weekday": "화",
@@ -268,7 +268,7 @@
         },
         {
           "id": "W11b",
-          "topic": "방정식의 근 (2)",
+          "topic": "Roots of Equations (2)",
           "kind": "lesson",
           "date": "2027-05-13",
           "weekday": "목",
@@ -283,7 +283,7 @@
       "sessions": [
         {
           "id": "W12a",
-          "topic": "방정식의 근 (3)",
+          "topic": "Roots of Equations (3)",
           "kind": "lesson",
           "date": "2027-05-18",
           "weekday": "화",
@@ -293,7 +293,7 @@
         },
         {
           "id": "W12b",
-          "topic": "곡선 적합 (1)",
+          "topic": "Curve Fitting (1)",
           "kind": "lesson",
           "date": "2027-05-20",
           "weekday": "목",
@@ -308,7 +308,7 @@
       "sessions": [
         {
           "id": "W13a",
-          "topic": "곡선 적합 (2)",
+          "topic": "Curve Fitting (2)",
           "kind": "lesson",
           "date": "2027-05-25",
           "weekday": "화",
@@ -318,7 +318,7 @@
         },
         {
           "id": "W13b",
-          "topic": "곡선 적합 (3)",
+          "topic": "Curve Fitting (3)",
           "kind": "lesson",
           "date": "2027-05-27",
           "weekday": "목",
@@ -333,7 +333,7 @@
       "sessions": [
         {
           "id": "W14a",
-          "topic": "상미분방정식 (1)",
+          "topic": "Ordinary Differential Equations (1)",
           "kind": "lesson",
           "date": "2027-06-01",
           "weekday": "화",
@@ -343,7 +343,7 @@
         },
         {
           "id": "W14b",
-          "topic": "상미분방정식 (2)",
+          "topic": "Ordinary Differential Equations (2)",
           "kind": "lesson",
           "date": "2027-06-03",
           "weekday": "목",
@@ -358,7 +358,7 @@
       "sessions": [
         {
           "id": "W15a",
-          "topic": "종합 복습",
+          "topic": "Review of Weeks 8–14",
           "kind": "lesson",
           "date": "2027-06-08",
           "weekday": "화",
@@ -368,7 +368,7 @@
         },
         {
           "id": "W15b",
-          "topic": "기말평가",
+          "topic": "Final Exam",
           "kind": "assessment",
           "date": "2027-06-10",
           "weekday": "목",

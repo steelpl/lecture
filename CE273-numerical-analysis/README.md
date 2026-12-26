@@ -1,30 +1,31 @@
-# 수치해석및실습 · CE273
+# CE273 · Numerical Analysis and Practice
 
-수식에서 반복 계산으로 이어지는 과정을 확인. 알고리즘의 갱신식·중간값·오차를 읽고 계산 조건에 따른 차이 해석
+The lectures work through each method in Excel. One Python notebook per week then repeats the same calculation and gives the same results.
 
-수업에서 해당 개념을 배운 뒤 아래 자료 사용. 모든 주차에 별도 실습이 있는 것은 아님
+1. **Excel**: enter the formulas yourself and watch how each value is calculated.
+2. **Python**: run the code, compare the output with your Excel cells, and find the line that does each step.
+3. **Question**: change one input in both and explain what changes.
 
-[학습 방법](LEARNING_GUIDE.md) · [학기 운영안내](../CURRENT_OFFERING.md)
+[How to study](LEARNING_GUIDE.md) · [Course schedule](../CURRENT_OFFERING.md)
 
-Excel은 같은 문제의 계산 과정을 셀로 살펴보는 선택 자료. 같은 예제를 두 형식으로 모두 제출할 필요 없음
+| Week | Topic | Excel | Python | Question |
+|---|---|---|---|---|
+| 01 | Falling Parachutist | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week01/CE273_W01.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week01/CE273_W01.ipynb) | At what time is the difference between the two solutions largest, and what happens when the step size is halved? |
+| 02 | Python Basics | – | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb) | Can you predict the result of each cell before you run it? |
+| 03 | Loops and Functions | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week03/CE273_W03.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb) | Which Excel row shows the same values as one loop of the code? |
+| 04 | Round-off Errors | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week04/CE273_W04.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week04/CE273_W04.ipynb) | How many terms are needed for three significant figures, and why does subtraction lose digits? |
+| 05 | Taylor Series | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week05/CE273_W05.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb) | How does the distance from the expansion point change the error? |
+| 06 | Numerical Differentiation | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week06/CE273_W06.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week06/CE273_W06.ipynb) | By what factor does each error decrease when the step size is halved? |
+| 07 | Review of Weeks 1–6 / Midterm Exam | – | – | – |
+| 08 | Numerical Integration | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week08/CE273_W08.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week08/CE273_W08.ipynb) | By what factor does each error decrease when the number of segments doubles? |
+| 09 | Vectors, Matrices and Linear Systems | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week09/CE273_W09.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week09/CE273_W09.ipynb) | Which concentrations change when one input doubles? |
+| 10 | Gauss Elimination and Matrix Decomposition | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week10/CE273_W10.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week10/CE273_W10.ipynb) | Which cells keep the same values when only the right-hand side changes? |
+| 11 | Bracketing and Open Methods | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week11/CE273_W11.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week11/CE273_W11.ipynb) | Which method needs the fewest iterations to reach the same tolerance? |
+| 12 | Root Methods Compared and Linear Regression | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week12/CE273_W12.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb) | How much do the slope and r² change when one point is removed? |
+| 13 | Polynomial Regression and Interpolation | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week13/CE273_W13.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb) | Do the Newton and Lagrange polynomials give the same estimate? |
+| 14 | Ordinary Differential Equations | [Workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week14/CE273_W14.xlsx) | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.ipynb) | By what factor does the error of each method decrease when the step size is halved? |
+| 15 | Review of Weeks 8–14 / Final Exam | – | – | – |
 
-| 주차 | 실습 | 할 일 | 자료 |
-| --- | --- | --- | --- |
-| 02 | Python 계산·자료형 | x=0.5에서 1+x+x²/2 계산. x=1.0으로 변경하고 출력 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week02/CE273_W02.ipynb) |
-| 03 | 제어문·함수·배열 | 반복문과 함수로 같은 계산 수행. 반복 중 갱신되는 값 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week03/CE273_W03.ipynb) |
-| 04 | 오차·급수·정밀도 | e^0.5의 부분합과 근사 상대오차를 비교하여 종료 시점 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week04/CE273_W04.ipynb) |
-| 05 | Taylor 전개 | 기하급수·지수함수·사인함수를 항 수별로 근사하고 오차·수렴 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week05/CE273_W05.ipynb) |
-| 06 | 수치미분 | 전진·후진·중앙차분과 간격에 따른 오차 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week06/CE273_W06.ipynb) |
-| 08 | 수치적분 | 같은 다항식에 사다리꼴·Simpson 공식을 적용. 분할 수에 따른 오차 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week08/CE273_W08.ipynb) |
-| 09 | 행렬·선형계 | 반응조의 질량보존식을 행렬로 풀고 잔차 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week09/CE273_W09.ipynb) |
-| 10 | 선형계·분해 | 유일해·자유변수와 피벗, LU·Cholesky의 조건 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week10/CE273_W10.ipynb) |
-| 11 | 방정식의 근 | 낙하산 항력계수의 이분법 반복표 작성. Newton·할선법의 갱신 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week11/CE273_W11.ipynb) |
-| 12 | 가위치법·회귀 | x^10−1의 구간 갱신과 정체 확인. 8쌍 자료의 최소제곱 직선 계산 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb) |
-| 13 | 회귀·보간 | 다항 회귀와 Newton·Lagrange·스플라인 보간의 차이 확인 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb) |
-| 14 | 상미분방정식 | 같은 초기값 문제에 Euler·RK2·RK4 적용. 간격과 오차 비교 | [Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week14/CE273_W14.ipynb) |
-| 04 | 급수 반복표 | 노트북과 같은 e^0.5의 부분합과 종료 기준을 셀 수식으로 확인 | [Excel·선택](week04/CE273_W04.xlsx) |
-| 08 | 적분 가중치 | 노트북과 같은 다항식의 분할점·가중치·근삿값 확인 | [Excel·선택](week08/CE273_W08.xlsx) |
-| 11 | 이분법 반복표 | 노트북과 같은 항력계수 문제에서 구간 폭이 줄어드는 과정 확인 | [Excel·선택](week11/CE273_W11.xlsx) |
-| 14 | Euler·RK4 계산표 | 노트북과 같은 초기값 문제의 h=0.5와 0.25 결과 비교 | [Excel·선택](week14/CE273_W14.xlsx) |
+Weeks 7 and 15 are for review and exams and have no practice files.
 
-데이터의 의미와 출처: [자료 출처](DATA_SOURCES.md)
+Data and references: [Data sources](DATA_SOURCES.md)

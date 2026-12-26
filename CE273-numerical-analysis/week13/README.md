@@ -1,11 +1,14 @@
-# 곡선 적합 (2) · 곡선 적합 (3)
+# Curve Fitting (2) · Curve Fitting (3)
 
-**회귀·보간**
+**Polynomial Regression and Interpolation**
 
-다항 회귀와 Newton·Lagrange·스플라인 보간의 차이 확인
+Solve the normal equations, then estimate values between data points.
 
-[회귀·보간 열기·Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb)
+- [Excel workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week13/CE273_W13.xlsx) – sheets: `Polynomial regression`, `Normal equations`, `Newton interpolation`, `Lagrange interpolation`, `Linear spline`
+- [Python notebook in Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week13/CE273_W13.ipynb) – the same calculation with the same results
 
-처음에는 위에서 아래로 실행. 수업에서 다룬 절의 질문에 따라 값이나 조건 변경
+Enter the formulas in Excel first. Then run the notebook from top to bottom and compare the output with your cells.
 
-[과목 안내](../) · [학기 운영안내](../../CURRENT_OFFERING.md)
+Question: Do the Newton and Lagrange polynomials give the same estimate?
+
+[Course page](../) · [Course schedule](../../CURRENT_OFFERING.md)

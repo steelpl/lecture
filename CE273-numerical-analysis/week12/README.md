@@ -1,11 +1,14 @@
-# 방정식의 근 (3) · 곡선 적합 (1)
+# Roots of Equations (3) · Curve Fitting (1)
 
-**가위치법·회귀**
+**Root Methods Compared and Linear Regression**
 
-x^10−1의 구간 갱신과 정체 확인. 8쌍 자료의 최소제곱 직선 계산
+Compare the root methods on one function, then fit a straight line and a power model to wind-tunnel data.
 
-[가위치법·회귀 열기·Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb)
+- [Excel workbook](https://github.com/steelpl/lecture/raw/main/CE273-numerical-analysis/week12/CE273_W12.xlsx) – sheets: `Root methods`, `Modified false position`, `Linear regression`, `Power model`
+- [Python notebook in Colab](https://colab.research.google.com/github/steelpl/lecture/blob/main/CE273-numerical-analysis/week12/CE273_W12.ipynb) – the same calculation with the same results
 
-처음에는 위에서 아래로 실행. 수업에서 다룬 절의 질문에 따라 값이나 조건 변경
+Enter the formulas in Excel first. Then run the notebook from top to bottom and compare the output with your cells.
 
-[과목 안내](../) · [학기 운영안내](../../CURRENT_OFFERING.md)
+Question: How much do the slope and r² change when one point is removed?
+
+[Course page](../) · [Course schedule](../../CURRENT_OFFERING.md)
