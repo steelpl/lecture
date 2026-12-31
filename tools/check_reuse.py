@@ -23,12 +23,14 @@ class ReuseChecks(unittest.TestCase):
         current = schedule(self.config, self.courses)
         for code in ['CE202', 'CE273']:
             old = json.loads((ROOT / ('offerings/2027-1/provenance/' + code + '_CALENDAR_2027.json')).read_text(encoding='utf-8'))
-            before = [(s['date'], s['mode']) for w in old for s in w['sessions']]
+            # The provenance calendar stays as recorded; later approved changes are listed here.
+            changed = {'2027-05-20': '온라인 영상강의'}
+            before = [(s['date'], changed.get(s['date'], s['mode'])) for w in old for s in w['sessions']]
             after = [(s['date'], s['mode']) for w in current[code]['weeks'] for s in w['sessions']]
             self.assertEqual(before, after)
         for value in current.values():
             online = [s['date'] for w in value['weeks'] for s in w['sessions'] if s['mode'] == '온라인 영상강의']
-            self.assertEqual(['2027-05-13', '2027-05-18'], online)
+            self.assertEqual(['2027-05-13', '2027-05-18', '2027-05-20'], online)
 
     def test_new_semester_does_not_rewrite_materials(self):
         paths = [p for folder in ROOT.glob('CE*') for p in folder.rglob('*') if p.is_file()]
