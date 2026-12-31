@@ -258,7 +258,7 @@
       "sessions": [
         {
           "id": "W11a",
-          "topic": "퀴즈 #3·프로그래밍 연습 (1)",
+          "topic": "퀴즈 #3·문제 명세와 검증",
           "kind": "lesson",
           "date": "2027-05-11",
           "weekday": "화",
@@ -268,7 +268,7 @@
         },
         {
           "id": "W11b",
-          "topic": "프로그래밍 연습 (2)",
+          "topic": "여러 파일 다루기",
           "kind": "lesson",
           "date": "2027-05-13",
           "weekday": "목",
@@ -283,7 +283,7 @@
       "sessions": [
         {
           "id": "W12a",
-          "topic": "프로그래밍 연습 (3)",
+          "topic": "관측자료 읽기와 점검",
           "kind": "lesson",
           "date": "2027-05-18",
           "weekday": "화",
@@ -293,7 +293,7 @@
         },
         {
           "id": "W12b",
-          "topic": "프로그래밍 연습 (4)",
+          "topic": "자료 요약과 그래프",
           "kind": "lesson",
           "date": "2027-05-20",
           "weekday": "목",
@@ -308,7 +308,7 @@
       "sessions": [
         {
           "id": "W13a",
-          "topic": "프로그래밍 연습 (5)",
+          "topic": "디버깅과 테스트",
           "kind": "lesson",
           "date": "2027-05-25",
           "weekday": "화",
@@ -318,7 +318,7 @@
         },
         {
           "id": "W13b",
-          "topic": "정규표현식 (1)",
+          "topic": "정규표현식",
           "kind": "lesson",
           "date": "2027-05-27",
           "weekday": "목",
@@ -333,7 +333,7 @@
       "sessions": [
         {
           "id": "W14a",
-          "topic": "정규표현식 (2)",
+          "topic": "AI와 함께 문제 풀기",
           "kind": "lesson",
           "date": "2027-06-01",
           "weekday": "화",
@@ -343,7 +343,7 @@
         },
         {
           "id": "W14b",
-          "topic": "정규표현식 (3)",
+          "topic": "미니 프로젝트",
           "kind": "lesson",
           "date": "2027-06-03",
           "weekday": "목",
