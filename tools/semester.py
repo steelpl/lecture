@@ -79,7 +79,8 @@ def markdown(value, course):
         modes = {'대면': 'In person', '온라인 영상강의': 'Online video lecture',
                  '평가 예정': 'Assessment planned', '평가': 'Assessment',
                  '예정': 'Planned', '확정': 'Confirmed'}
-        reasons = {'부처님오신날': "Buddha's Birthday", '개교기념일': 'University anniversary'}
+        reasons = {'부처님오신날': "Buddha's Birthday", '개교기념일': 'University anniversary',
+                   '수자원학회 학술발표회': 'KWRA conference'}
         lines = ['# ' + value['term'] + ' · ' + value['name'], '',
                  'Use the common learning materials. This page records dates, teaching format and assessment arrangements.', '',
                  '| Week | Session 1 | Session 2 |', '| --- | --- | --- |']

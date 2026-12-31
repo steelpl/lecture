@@ -297,8 +297,8 @@
           "kind": "lesson",
           "date": "2027-05-20",
           "weekday": "목",
-          "mode": "대면",
-          "reason": "",
+          "mode": "온라인 영상강의",
+          "reason": "수자원학회 학술발표회",
           "status": ""
         }
       ]
